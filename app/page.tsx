@@ -45,11 +45,16 @@ const publishedMetadata: Record<string, {author:string; year:string; category:'�
   'Deep Learning and Computational Physics':{author:'Deep Ray, Orazio Pinti, Assad A. Oberai',year:'2023',category:'AI'},
   'Mathematical Theory of Deep Learning':{author:'Philipp Petersen, Jakob Zech',year:'2026',category:'AI'},
 };
-const books: Book[] = [...newBooks.map(item => ({...item, category:item.category as BookCategory, cover:asset(item.cover), downloads:item.downloads.map(file => ({...file, url:file.url.startsWith('https://') ? file.url : asset(file.url)}))})), ...publishedBooks.map(item => ({...item, ...publishedMetadata[item.en]}))];
+const publicationYear = (book:Book) => Number(book.year?.match(/^\d{4}\b/)?.[0] ?? 0);
+const books: Book[] = [
+  ...newBooks.map(item => ({...item, category:item.category as BookCategory, cover:asset(item.cover), downloads:item.downloads.map(file => ({...file, url:file.url.startsWith('https://') ? file.url : asset(file.url)}))})),
+  ...publishedBooks.map(item => ({...item, ...publishedMetadata[item.en]})),
+].sort((a, b) => publicationYear(b) - publicationYear(a));
 type ContentsRow = { title:string; page:number|null; depth:number; printedPage?:string };
 type BookDetails = { summary:string; contents:ContentsRow[]; contentsFile:number; contentsNote?:string };
 const details = bookDetails as Record<string, BookDetails>;
 const bookId = (book:Book) => book.cover.split('/').pop()!.replace(/\.jpg$/, '');
+const bookAliases = new Map([['the-principles-of-diffusion-models', 'principles-diffusion']]);
 const filesFor = (book:Book): DownloadItem[] => book.downloads ?? (book.translation ? [{label:'中文译本',url:book.translation,size:book.ts}] : []);
 
 function FileActions({book,detail=false}:{book:Book;detail?:boolean}) {
@@ -83,7 +88,15 @@ export default function Home() {
   const [menuOpen,setMenuOpen] = useState(false);
   const [dark,setDark] = useState(false);
   const [detailId,setDetailId] = useState<string|null>(null);
-  useEffect(() => { const sync=()=>{const match=window.location.hash.match(/^#book\/([a-z0-9-]+)$/);setDetailId(match ? match[1] : null)};sync();window.addEventListener('hashchange',sync);return ()=>window.removeEventListener('hashchange',sync); },[]);
+  useEffect(() => {
+    const sync = () => {
+      const id = window.location.hash.match(/^#book\/([a-z0-9-]+)$/)?.[1];
+      setDetailId(id ? bookAliases.get(id) ?? id : null);
+    };
+    sync();
+    window.addEventListener('hashchange', sync);
+    return () => window.removeEventListener('hashchange', sync);
+  }, []);
   useEffect(() => { const saved=localStorage.getItem('wuyi-theme'); const value=saved?saved==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches; setDark(value); document.documentElement.dataset.theme=value?'dark':'light'; },[]);
   const filtered=useMemo(()=>{const q=query.trim().toLowerCase(); return books.filter(b=>(category==='全部'||b.category===category)&&(!q||[b.zh,b.en,b.field,b.author,b.year,b.category].join(' ').toLowerCase().includes(q)));},[query,category]);
   const active=navItems.find(item=>item.id===section)!;

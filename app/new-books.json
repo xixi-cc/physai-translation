@@ -251,12 +251,12 @@
     "en": "The Principles of Diffusion Models",
     "field": "生成模型",
     "cover": "/covers/principles-diffusion.jpg",
-    "original": "https://the-principles-of-diffusion-models.github.io/",
-    "sourceLabel": "原文来源",
-    "os": "Chieh-Hsin Lai, Yang Song, Dongjun Kim, Yuki Mitsufuji, Stefano Ermon",
+    "original": "https://arxiv.org/abs/2510.21890v3",
+    "sourceLabel": "arXiv 原著",
+    "os": "arXiv:2510.21890v3",
     "ts": "PDF",
     "date": "2026-11",
-    "scope": "arXiv v3 版本",
+    "scope": "arXiv v3 全译 · 12 章、附录 A–D · 330 页",
     "downloads": [
       {
         "label": "中文译本",
@@ -445,6 +445,28 @@
     "category": "AI"
   },
   {
+    "zh": "广义全局对称性讲义：原理与应用",
+    "en": "Lectures on Generalized Global Symmetries: Principles and Applications",
+    "field": "量子场论与广义对称性",
+    "date": "2026-11-20",
+    "scope": "完整七章、习题与术语索引 · 66页",
+    "author": "Nabil Iqbal",
+    "year": "2025",
+    "cover": "/covers/generalized-global-symmetries.jpg",
+    "original": "https://link.springer.com/book/10.1007/978-3-032-00022-4",
+    "sourceLabel": "出版社页面",
+    "os": "Springer · 开放获取",
+    "ts": "PDF",
+    "category": "物理",
+    "downloads": [
+      {
+        "label": "中文译本",
+        "url": "/pdfs/generalized-global-symmetries-zh.pdf",
+        "size": "1.7 MB"
+      }
+    ]
+  },
+  {
     "zh": "流模型与扩散模型的几何与随机分析：一篇综述",
     "en": "Geometry and Stochastic Analysis of Flow and Diffusion Models: A Survey",
     "field": "生成模型与随机分析",
@@ -463,28 +485,6 @@
         "label": "中文译本",
         "url": "/pdfs/geometry-and-stochastic-analysis-of-flow-and-diffusion-models-zh.pdf",
         "size": "1.9 MB"
-      }
-    ]
-  },
-  {
-    "zh": "扩散模型原理",
-    "en": "The Principles of Diffusion Models",
-    "field": "扩散模型与深度生成建模",
-    "date": "2026-12-02",
-    "scope": "arXiv v3 全译 · 12 章、附录 A–D · 330 页",
-    "author": "Chieh-Hsin Lai, Yang Song, Dongjun Kim, Yuki Mitsufuji, Stefano Ermon",
-    "year": "2025",
-    "cover": "/covers/the-principles-of-diffusion-models.jpg",
-    "original": "https://arxiv.org/abs/2510.21890v3",
-    "sourceLabel": "arXiv 原著",
-    "os": "arXiv:2510.21890v3",
-    "ts": "PDF",
-    "category": "AI",
-    "downloads": [
-      {
-        "label": "中文译本",
-        "url": "/pdfs/the-principles-of-diffusion-models-zh.pdf",
-        "size": "9.1 MB"
       }
     ]
   },
