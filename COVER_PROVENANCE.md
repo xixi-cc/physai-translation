@@ -32,3 +32,7 @@
 | 市场流体动力学 | `hydrodynamics-of-markets.jpg` | 出版社正式封面 | [出版社书页](https://www.cambridge.org/core/books/hydrodynamics-of-markets/1518AE3A15E7459C3847C946B6385D31) | Cambridge 在线版（2024），DOI `10.1017/9781009503129`。取出版社在线 PDF 的完整前封面，保留书名、作者和标识。 |
 | 经济与金融物理导论 | `physics-of-economy-and-finance.jpg` | 出版社正式封面 | [出版社书页](https://link.springer.com/book/10.1007/978-3-032-04346-7) | Springer 2025 年版，DOI `10.1007/978-3-032-04346-7`。使用出版社高分辨率封面，等比缩放。 |
 | 量化金融：投资、资产定价与衍生品导论 | `quantitative-finance-walden.jpg` | 出版社正式封面 | [出版社书页](https://press.princeton.edu/books/hardcover/9780691270685/quantitative-finance) | Princeton University Press 2026 年版，纸书 ISBN `9780691270685`，对应原书 PDF ISBN `9780691270715`。使用出版社书页提供的原版封面，等比缩放。 |
+| 流模型与扩散模型的几何与随机分析：一篇综述 | geometry-and-stochastic-analysis-of-flow-and-diffusion-models.jpg | 译本首页降级封面 | [原著或作者项目页](https://arxiv.org/abs/2611.12107v1) | 该版本为 arXiv 综述预印本，无可核实的正式封面。使用同版中文译本第 1 页等比渲染。 |
+| 扩散模型原理 | the-principles-of-diffusion-models.jpg | 译本首页降级封面 | [原著或作者项目页](https://the-principles-of-diffusion-models.github.io/) | 作者书目页标为 MIT Press 预计 2027 年出版，暂无可核实的正式封面。使用同版中文译本第 1 页等比渲染。 |
+| 写给机器学习者的最优输运 | optimal-transport-for-machine-learners.jpg | 译本首页降级封面 | [原著或作者项目页](https://www.gpeyre.com/ot4ml/) | 作者站展示项目标志、原稿预览和其他参考书封面，未见该书的可核实正式封面。使用同版中文译本第 1 页等比渲染。 |
+| 机器学习的能量视角 | an-energy-based-perspective-on-machine-learning.jpg | 译本首页降级封面 | [原著或作者项目页](https://energy-based-model.github.io/) | 作者站将此作列为 arXiv 教程，未见可核实的正式封面。使用同版中文译本第 1 页等比渲染。 |

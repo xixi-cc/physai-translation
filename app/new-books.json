@@ -443,5 +443,93 @@
     "author": "Chris Thomas",
     "year": "2026",
     "category": "AI"
+  },
+  {
+    "zh": "流模型与扩散模型的几何与随机分析：一篇综述",
+    "en": "Geometry and Stochastic Analysis of Flow and Diffusion Models: A Survey",
+    "field": "生成模型与随机分析",
+    "date": "2026-12-02",
+    "scope": "综述全文 · 129 页",
+    "author": "Ehsan Mirafzali, Razvan Marinescu",
+    "year": "2026",
+    "cover": "/covers/geometry-and-stochastic-analysis-of-flow-and-diffusion-models.jpg",
+    "original": "https://arxiv.org/abs/2611.12107v1",
+    "sourceLabel": "arXiv 原著",
+    "os": "arXiv:2611.12107v1",
+    "ts": "PDF",
+    "category": "AI",
+    "downloads": [
+      {
+        "label": "中文译本",
+        "url": "/pdfs/geometry-and-stochastic-analysis-of-flow-and-diffusion-models-zh.pdf",
+        "size": "1.9 MB"
+      }
+    ]
+  },
+  {
+    "zh": "扩散模型原理",
+    "en": "The Principles of Diffusion Models",
+    "field": "扩散模型与深度生成建模",
+    "date": "2026-12-02",
+    "scope": "arXiv v3 全译 · 12 章、附录 A–D · 330 页",
+    "author": "Chieh-Hsin Lai, Yang Song, Dongjun Kim, Yuki Mitsufuji, Stefano Ermon",
+    "year": "2025",
+    "cover": "/covers/the-principles-of-diffusion-models.jpg",
+    "original": "https://arxiv.org/abs/2510.21890v3",
+    "sourceLabel": "arXiv 原著",
+    "os": "arXiv:2510.21890v3",
+    "ts": "PDF",
+    "category": "AI",
+    "downloads": [
+      {
+        "label": "中文译本",
+        "url": "/pdfs/the-principles-of-diffusion-models-zh.pdf",
+        "size": "9.1 MB"
+      }
+    ]
+  },
+  {
+    "zh": "写给机器学习者的最优输运",
+    "en": "Optimal Transport for Machine Learners",
+    "field": "最优输运与机器学习",
+    "date": "2026-12-02",
+    "scope": "arXiv v3 全译 · 16 章及附录 · 520 页",
+    "author": "Gabriel Peyré",
+    "year": "2025",
+    "cover": "/covers/optimal-transport-for-machine-learners.jpg",
+    "original": "https://arxiv.org/abs/2505.06589v3",
+    "sourceLabel": "arXiv 原著",
+    "os": "arXiv:2505.06589v3",
+    "ts": "PDF",
+    "category": "AI",
+    "downloads": [
+      {
+        "label": "中文译本",
+        "url": "/pdfs/optimal-transport-for-machine-learners-zh.pdf",
+        "size": "26.7 MB"
+      }
+    ]
+  },
+  {
+    "zh": "机器学习的能量视角",
+    "en": "An Energy-Based Perspective on Machine Learning",
+    "field": "能量模型与机器学习",
+    "date": "2026-12-02",
+    "scope": "教程全译 · 8 章及附录 · 69 页",
+    "author": "Bo Dai, Yilun Du",
+    "year": "2026",
+    "cover": "/covers/an-energy-based-perspective-on-machine-learning.jpg",
+    "original": "https://arxiv.org/abs/2611.14383v1",
+    "sourceLabel": "arXiv 原著",
+    "os": "arXiv:2611.14383v1",
+    "ts": "PDF",
+    "category": "AI",
+    "downloads": [
+      {
+        "label": "中文译本",
+        "url": "/pdfs/an-energy-based-perspective-on-machine-learning-zh.pdf",
+        "size": "4.3 MB"
+      }
+    ]
   }
 ]

@@ -34815,5 +34815,2558 @@
     ],
     "contentsFile": 0,
     "contentsNote": "目录链接直达中文译本对应页面，页码按译本印刷页码显示。"
+  },
+  "geometry-and-stochastic-analysis-of-flow-and-diffusion-models": {
+    "summary": "本综述从状态空间、概率测度空间和路径空间三种几何结构出发，介绍流模型与扩散模型。它以分部积分为线索，讨论得分估计、归一化流、流匹配、扩散采样及其收敛，并延伸到薛定谔桥、随机控制及非欧氏空间。中文译本依据 arXiv:2611.12107v1，由英文原文翻译而成。原文作者为 Ehsan Mirafzali 和 Razvan Marinescu，原文许可为 CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。",
+    "contents": [
+      {
+        "title": "引言",
+        "page": 5,
+        "depth": 0
+      },
+      {
+        "title": "作为测度输运的生成建模",
+        "page": 5,
+        "depth": 1
+      },
+      {
+        "title": "三种几何与一种微积分",
+        "page": 5,
+        "depth": 1
+      },
+      {
+        "title": "范围与结构",
+        "page": 6,
+        "depth": 1
+      },
+      {
+        "title": "阅读建议",
+        "page": 6,
+        "depth": 1
+      },
+      {
+        "title": "记号与约定",
+        "page": 7,
+        "depth": 1
+      },
+      {
+        "title": "第一部分 基础：三种几何与一种微积分",
+        "page": 7,
+        "depth": 0
+      },
+      {
+        "title": "测度输运与 P(M) 的几何",
+        "page": 7,
+        "depth": 1
+      },
+      {
+        "title": "推前与最优输运",
+        "page": 7,
+        "depth": 2
+      },
+      {
+        "title": "测度空间的几何",
+        "page": 9,
+        "depth": 2
+      },
+      {
+        "title": "熵输运与热流映射",
+        "page": 10,
+        "depth": 2
+      },
+      {
+        "title": "路径空间上的随机分析",
+        "page": 11,
+        "depth": 1
+      },
+      {
+        "title": "扩散及其路径测度",
+        "page": 11,
+        "depth": 2
+      },
+      {
+        "title": "时间反演与条件化",
+        "page": 12,
+        "depth": 2
+      },
+      {
+        "title": "控制、局部化与薛定谔问题",
+        "page": 13,
+        "depth": 2
+      },
+      {
+        "title": "分部积分：得分的来源",
+        "page": 14,
+        "depth": 1
+      },
+      {
+        "title": "高斯分部积分与得分匹配",
+        "page": 15,
+        "depth": 2
+      },
+      {
+        "title": "Malliavin 微积分概要",
+        "page": 15,
+        "depth": 2
+      },
+      {
+        "title": "由分部积分得到密度与得分",
+        "page": 17,
+        "depth": 2
+      },
+      {
+        "title": "一族无偏得分估计量",
+        "page": 18,
+        "depth": 2
+      },
+      {
+        "title": "第二部分 确定性流",
+        "page": 19,
+        "depth": 0
+      },
+      {
+        "title": "归一化流",
+        "page": 19,
+        "depth": 1
+      },
+      {
+        "title": "微分同胚的有限复合",
+        "page": 19,
+        "depth": 2
+      },
+      {
+        "title": "连续归一化流",
+        "page": 20,
+        "depth": 2
+      },
+      {
+        "title": "免模拟流：匹配目标",
+        "page": 22,
+        "depth": 1
+      },
+      {
+        "title": "流匹配与校正流",
+        "page": 22,
+        "depth": 2
+      },
+      {
+        "title": "随机插值过程与耦合",
+        "page": 23,
+        "depth": 2
+      },
+      {
+        "title": "推广",
+        "page": 24,
+        "depth": 2
+      },
+      {
+        "title": "流匹配的理论",
+        "page": 25,
+        "depth": 2
+      },
+      {
+        "title": "流映射与少步生成",
+        "page": 25,
+        "depth": 1
+      },
+      {
+        "title": "梯度流生成模型",
+        "page": 28,
+        "depth": 1
+      },
+      {
+        "title": "第三部分 扩散模型",
+        "page": 30,
+        "depth": 0
+      },
+      {
+        "title": "作为时间反演的基于得分的扩散",
+        "page": 30,
+        "depth": 1
+      },
+      {
+        "title": "前向与反向动力学",
+        "page": 30,
+        "depth": 2
+      },
+      {
+        "title": "似然与参数化",
+        "page": 31,
+        "depth": 2
+      },
+      {
+        "title": "其他前向过程",
+        "page": 32,
+        "depth": 2
+      },
+      {
+        "title": "得分估计",
+        "page": 33,
+        "depth": 1
+      },
+      {
+        "title": "目标函数及其方差",
+        "page": 33,
+        "depth": 2
+      },
+      {
+        "title": "用 Malliavin 微积分求非线性 SDE 的得分",
+        "page": 34,
+        "depth": 2
+      },
+      {
+        "title": "一致性、经验得分与样本复杂度",
+        "page": 35,
+        "depth": 2
+      },
+      {
+        "title": "作为数值随机分析的采样器",
+        "page": 36,
+        "depth": 1
+      },
+      {
+        "title": "收敛性与统计理论",
+        "page": 37,
+        "depth": 1
+      },
+      {
+        "title": "误差分解与多项式复杂度保证",
+        "page": 37,
+        "depth": 2
+      },
+      {
+        "title": "更精细的保证",
+        "page": 38,
+        "depth": 2
+      },
+      {
+        "title": "统计最优性",
+        "page": 40,
+        "depth": 2
+      },
+      {
+        "title": "泛化、记忆与所学得分的几何",
+        "page": 40,
+        "depth": 1
+      },
+      {
+        "title": "第四部分 条件化、桥与控制",
+        "page": 43,
+        "depth": 0
+      },
+      {
+        "title": "作为 Doob h 变换的条件化",
+        "page": 43,
+        "depth": 1
+      },
+      {
+        "title": "条件得分与引导",
+        "page": 43,
+        "depth": 2
+      },
+      {
+        "title": "后验采样",
+        "page": 44,
+        "depth": 2
+      },
+      {
+        "title": "h 变换的学习与组合",
+        "page": 45,
+        "depth": 2
+      },
+      {
+        "title": "薛定谔桥与熵正则化最优输运",
+        "page": 46,
+        "depth": 1
+      },
+      {
+        "title": "用于采样与微调的随机最优控制",
+        "page": 48,
+        "depth": 1
+      },
+      {
+        "title": "从未归一化密度采样",
+        "page": 48,
+        "depth": 2
+      },
+      {
+        "title": "通过回归实施控制：SOC 匹配与伴随匹配",
+        "page": 50,
+        "depth": 2
+      },
+      {
+        "title": "微调、对齐与平均场博弈",
+        "page": 50,
+        "depth": 2
+      },
+      {
+        "title": "第五部分 超越欧氏空间与布朗噪声",
+        "page": 51,
+        "depth": 0
+      },
+      {
+        "title": "黎曼流形",
+        "page": 51,
+        "depth": 1
+      },
+      {
+        "title": "Lie 群、对称性与等变性",
+        "page": 53,
+        "depth": 1
+      },
+      {
+        "title": "离散状态空间与统计流形状态空间",
+        "page": 54,
+        "depth": 1
+      },
+      {
+        "title": "无穷维情形",
+        "page": 56,
+        "depth": 1
+      },
+      {
+        "title": "Lévy 过程与跳跃过程",
+        "page": 58,
+        "depth": 1
+      },
+      {
+        "title": "第六部分 生成动力学的物理学",
+        "page": 59,
+        "depth": 0
+      },
+      {
+        "title": "生成过程的统计物理",
+        "page": 59,
+        "depth": 1
+      },
+      {
+        "title": "反向动力学的相变",
+        "page": 59,
+        "depth": 2
+      },
+      {
+        "title": "高维学习与计算困难性",
+        "page": 61,
+        "depth": 2
+      },
+      {
+        "title": "非平衡热力学",
+        "page": 61,
+        "depth": 2
+      },
+      {
+        "title": "场论、重整化与全息",
+        "page": 63,
+        "depth": 1
+      },
+      {
+        "title": "随机量子化与格点场论",
+        "page": 63,
+        "depth": 2
+      },
+      {
+        "title": "作为输运的重整化与作为加噪的粗粒化",
+        "page": 64,
+        "depth": 2
+      },
+      {
+        "title": "全息",
+        "page": 65,
+        "depth": 2
+      },
+      {
+        "title": "尺度作为额外维度",
+        "page": 67,
+        "depth": 2
+      },
+      {
+        "title": "第七部分 综合",
+        "page": 68,
+        "depth": 0
+      },
+      {
+        "title": "统一视角",
+        "page": 68,
+        "depth": 1
+      },
+      {
+        "title": "开放问题",
+        "page": 76,
+        "depth": 1
+      },
+      {
+        "title": "结论",
+        "page": 77,
+        "depth": 1
+      },
+      {
+        "title": "参数化对照",
+        "page": 77,
+        "depth": 1
+      },
+      {
+        "title": "标准空间上的前向核",
+        "page": 78,
+        "depth": 1
+      },
+      {
+        "title": "术语索引",
+        "page": 129,
+        "depth": 1
+      }
+    ],
+    "contentsFile": 0,
+    "contentsNote": "目录链接直达中文译本对应的 PDF 页。"
+  },
+  "the-principles-of-diffusion-models": {
+    "summary": "本书从变分、得分和流三种视角推导扩散模型，说明它们如何通过学习随时间变化的动力学，将简单先验分布变换为数据分布。书中还讨论可控生成、数值采样和少步流映射。中文译本依据 2026 年修订的 arXiv:2510.21890v3 全文，原书项目页标注 MIT Press 预计于 2027 年出版。",
+    "contents": [
+      {
+        "title": "作者信息与摘要",
+        "page": 10,
+        "depth": 0
+      },
+      {
+        "title": "致谢",
+        "page": 12,
+        "depth": 0
+      },
+      {
+        "title": "序言与阅读路线",
+        "page": 14,
+        "depth": 0
+      },
+      {
+        "title": "记号",
+        "page": 20,
+        "depth": 0
+      },
+      {
+        "title": "第一部分 深度生成建模导论",
+        "page": 24,
+        "depth": 0
+      },
+      {
+        "title": "深度生成建模",
+        "page": 26,
+        "depth": 1
+      },
+      {
+        "title": "什么是深度生成建模？",
+        "page": 26,
+        "depth": 2
+      },
+      {
+        "title": "数学设定",
+        "page": 27,
+        "depth": 3
+      },
+      {
+        "title": "分布建模面临的挑战",
+        "page": 29,
+        "depth": 3
+      },
+      {
+        "title": "主要的深度生成模型",
+        "page": 30,
+        "depth": 2
+      },
+      {
+        "title": "建模的分类",
+        "page": 34,
+        "depth": 2
+      },
+      {
+        "title": "结束语",
+        "page": 34,
+        "depth": 2
+      },
+      {
+        "title": "第二部分 扩散模型的基础与视角",
+        "page": 36,
+        "depth": 0
+      },
+      {
+        "title": "变分视角：从 VAE 到 DDPM",
+        "page": 44,
+        "depth": 1
+      },
+      {
+        "title": "变分自编码器",
+        "page": 44,
+        "depth": 2
+      },
+      {
+        "title": "概率编码器与解码器",
+        "page": 45,
+        "depth": 3
+      },
+      {
+        "title": "通过证据下界（ELBO）训练",
+        "page": 45,
+        "depth": 3
+      },
+      {
+        "title": "高斯 VAE",
+        "page": 47,
+        "depth": 3
+      },
+      {
+        "title": "标准 VAE 的缺点",
+        "page": 47,
+        "depth": 3
+      },
+      {
+        "title": "（可选）从标准 VAE 到层次 VAE",
+        "page": 48,
+        "depth": 3
+      },
+      {
+        "title": "变分视角：DDPM",
+        "page": 50,
+        "depth": 2
+      },
+      {
+        "title": "正向过程（固定编码器）",
+        "page": 51,
+        "depth": 3
+      },
+      {
+        "title": "反向去噪过程（可学习解码器）",
+        "page": 52,
+        "depth": 3
+      },
+      {
+        "title": "反向转移核 p(xi-1xi) 的建模",
+        "page": 54,
+        "depth": 3
+      },
+      {
+        "title": "预测与损失的实际选择",
+        "page": 55,
+        "depth": 3
+      },
+      {
+        "title": "DDPM 的 ELBO",
+        "page": 56,
+        "depth": 3
+      },
+      {
+        "title": "采样",
+        "page": 58,
+        "depth": 3
+      },
+      {
+        "title": "结束语",
+        "page": 60,
+        "depth": 2
+      },
+      {
+        "title": "得分视角：从 EBM 到 NCSN",
+        "page": 62,
+        "depth": 1
+      },
+      {
+        "title": "基于能量的模型",
+        "page": 62,
+        "depth": 2
+      },
+      {
+        "title": "用能量函数建模概率分布",
+        "page": 62,
+        "depth": 3
+      },
+      {
+        "title": "动机：什么是得分？",
+        "page": 63,
+        "depth": 3
+      },
+      {
+        "title": "通过得分匹配训练 EBM",
+        "page": 64,
+        "depth": 3
+      },
+      {
+        "title": "使用得分函数的 Langevin 采样",
+        "page": 65,
+        "depth": 3
+      },
+      {
+        "title": "从基于能量到基于得分的生成模型",
+        "page": 67,
+        "depth": 2
+      },
+      {
+        "title": "用得分匹配训练",
+        "page": 67,
+        "depth": 3
+      },
+      {
+        "title": "用 Langevin 动力学采样",
+        "page": 68,
+        "depth": 3
+      },
+      {
+        "title": "序曲：基于得分的生成模型",
+        "page": 69,
+        "depth": 3
+      },
+      {
+        "title": "去噪得分匹配",
+        "page": 69,
+        "depth": 2
+      },
+      {
+        "title": "动机",
+        "page": 69,
+        "depth": 3
+      },
+      {
+        "title": "训练",
+        "page": 69,
+        "depth": 3
+      },
+      {
+        "title": "采样",
+        "page": 71,
+        "depth": 3
+      },
+      {
+        "title": "为什么 DSM 是去噪：Tweedie 公式",
+        "page": 72,
+        "depth": 3
+      },
+      {
+        "title": "（可选）为什么 DSM 是去噪：SURE",
+        "page": 73,
+        "depth": 3
+      },
+      {
+        "title": "（可选）广义得分匹配",
+        "page": 74,
+        "depth": 3
+      },
+      {
+        "title": "多噪声水平的去噪得分匹配（NCSN）",
+        "page": 75,
+        "depth": 2
+      },
+      {
+        "title": "动机",
+        "page": 75,
+        "depth": 3
+      },
+      {
+        "title": "训练",
+        "page": 76,
+        "depth": 3
+      },
+      {
+        "title": "采样",
+        "page": 78,
+        "depth": 3
+      },
+      {
+        "title": "总结：NCSN 与 DDPM 的比较",
+        "page": 79,
+        "depth": 2
+      },
+      {
+        "title": "结束语",
+        "page": 79,
+        "depth": 2
+      },
+      {
+        "title": "当代扩散模型：得分 SDE 框架",
+        "page": 82,
+        "depth": 1
+      },
+      {
+        "title": "得分 SDE 的原理",
+        "page": 83,
+        "depth": 2
+      },
+      {
+        "title": "动机：从离散到连续时间过程",
+        "page": 83,
+        "depth": 3
+      },
+      {
+        "title": "正向时间 SDE：从数据到噪声",
+        "page": 85,
+        "depth": 3
+      },
+      {
+        "title": "用于生成的逆时间随机过程",
+        "page": 86,
+        "depth": 3
+      },
+      {
+        "title": "用于生成的确定性过程（概率流 ODE）",
+        "page": 88,
+        "depth": 3
+      },
+      {
+        "title": "正逆时间 SDE 与 PF-ODE 的边缘匹配",
+        "page": 88,
+        "depth": 2
+      },
+      {
+        "title": "用 Fokker–Planck 方程保证边缘密度对齐",
+        "page": 88,
+        "depth": 3
+      },
+      {
+        "title": "可计算的例子：高斯动力学的演化",
+        "page": 91,
+        "depth": 3
+      },
+      {
+        "title": "得分 SDE 的训练与采样",
+        "page": 93,
+        "depth": 2
+      },
+      {
+        "title": "训练",
+        "page": 93,
+        "depth": 3
+      },
+      {
+        "title": "采样与推断",
+        "page": 94,
+        "depth": 3
+      },
+      {
+        "title": "SDE 的具体实例",
+        "page": 96,
+        "depth": 2
+      },
+      {
+        "title": "VE SDE",
+        "page": 96,
+        "depth": 3
+      },
+      {
+        "title": "VP SDE",
+        "page": 97,
+        "depth": 3
+      },
+      {
+        "title": "（可选）如何导出扰动核？",
+        "page": 97,
+        "depth": 3
+      },
+      {
+        "title": "通过累积扰动核直接理解扩散",
+        "page": 98,
+        "depth": 2
+      },
+      {
+        "title": "与得分 SDE 的联系",
+        "page": 99,
+        "depth": 3
+      },
+      {
+        "title": "与变分扩散模型的联系",
+        "page": 100,
+        "depth": 3
+      },
+      {
+        "title": "（可选）通过边缘化与 Bayes 规则理解 Fokker–Planck 方程和逆时间 SDE",
+        "page": 101,
+        "depth": 2
+      },
+      {
+        "title": "从转移核边缘化得到 Fokker–Planck 方程",
+        "page": 102,
+        "depth": 3
+      },
+      {
+        "title": "逆时间 SDE 为什么具有这一形式？",
+        "page": 102,
+        "depth": 3
+      },
+      {
+        "title": "结束语",
+        "page": 104,
+        "depth": 2
+      },
+      {
+        "title": "流视角：从归一化流到流匹配",
+        "page": 106,
+        "depth": 1
+      },
+      {
+        "title": "流模型：归一化流与神经 ODE",
+        "page": 107,
+        "depth": 2
+      },
+      {
+        "title": "归一化流",
+        "page": 107,
+        "depth": 3
+      },
+      {
+        "title": "神经 ODE",
+        "page": 109,
+        "depth": 3
+      },
+      {
+        "title": "流匹配框架",
+        "page": 112,
+        "depth": 2
+      },
+      {
+        "title": "从得分方法得到的启示",
+        "page": 112,
+        "depth": 3
+      },
+      {
+        "title": "流匹配框架",
+        "page": 114,
+        "depth": 3
+      },
+      {
+        "title": "扩散模型、一般流匹配与 NODE 的比较",
+        "page": 117,
+        "depth": 3
+      },
+      {
+        "title": "（可选）底层规则",
+        "page": 117,
+        "depth": 3
+      },
+      {
+        "title": "构造分布间的概率路径与速度",
+        "page": 119,
+        "depth": 2
+      },
+      {
+        "title": "关键特例：高斯到高斯桥的边缘与速度",
+        "page": 119,
+        "depth": 3
+      },
+      {
+        "title": "先指定条件概率路径的构造",
+        "page": 120,
+        "depth": 3
+      },
+      {
+        "title": "先指定条件流的构造",
+        "page": 122,
+        "depth": 3
+      },
+      {
+        "title": "先指定概率路径与先指定流的比较",
+        "page": 124,
+        "depth": 3
+      },
+      {
+        "title": "条件路径笔直不意味着边缘流笔直",
+        "page": 124,
+        "depth": 3
+      },
+      {
+        "title": "（可选）典范仿射流的性质",
+        "page": 126,
+        "depth": 2
+      },
+      {
+        "title": "流的整流：从带噪猜测到有结构的配对",
+        "page": 126,
+        "depth": 3
+      },
+      {
+        "title": "Reflow：迭代拉直流",
+        "page": 127,
+        "depth": 3
+      },
+      {
+        "title": "Reflow 的性质",
+        "page": 128,
+        "depth": 3
+      },
+      {
+        "title": "结束语",
+        "page": 129,
+        "depth": 2
+      },
+      {
+        "title": "统一而系统的扩散模型视角",
+        "page": 130,
+        "depth": 1
+      },
+      {
+        "title": "条件化技巧：扩散模型的秘诀",
+        "page": 131,
+        "depth": 2
+      },
+      {
+        "title": "理清扩散模型训练损失的路线图",
+        "page": 134,
+        "depth": 2
+      },
+      {
+        "title": "四种常见参数化",
+        "page": 134,
+        "depth": 3
+      },
+      {
+        "title": "拆解扩散模型的训练目标",
+        "page": 135,
+        "depth": 3
+      },
+      {
+        "title": "扩散模型中的等价",
+        "page": 138,
+        "depth": 2
+      },
+      {
+        "title": "四种预测类型等价",
+        "page": 138,
+        "depth": 3
+      },
+      {
+        "title": "不同参数化下的PF-ODE",
+        "page": 139,
+        "depth": 3
+      },
+      {
+        "title": "所有仿射流都等价",
+        "page": 140,
+        "depth": 3
+      },
+      {
+        "title": "（可选）参数化与规范流的分析",
+        "page": 143,
+        "depth": 3
+      },
+      {
+        "title": "共同基础：Fokker–Planck方程",
+        "page": 145,
+        "depth": 2
+      },
+      {
+        "title": "流方法与得分SDE的联系",
+        "page": 147,
+        "depth": 3
+      },
+      {
+        "title": "结束语",
+        "page": 149,
+        "depth": 2
+      },
+      {
+        "title": "（可选）扩散模型与最优传输",
+        "page": 150,
+        "depth": 1
+      },
+      {
+        "title": "分布到分布转换的序幕",
+        "page": 150,
+        "depth": 2
+      },
+      {
+        "title": "问题设定的分类",
+        "page": 151,
+        "depth": 2
+      },
+      {
+        "title": "最优传输（OT）",
+        "page": 151,
+        "depth": 3
+      },
+      {
+        "title": "熵正则最优传输（EOT）",
+        "page": 153,
+        "depth": 3
+      },
+      {
+        "title": "Schrödinger桥（SB）",
+        "page": 155,
+        "depth": 3
+      },
+      {
+        "title": "全局推前与局部动力学：DGM的OT类比",
+        "page": 158,
+        "depth": 3
+      },
+      {
+        "title": "不同最优传输表述的关系",
+        "page": 159,
+        "depth": 2
+      },
+      {
+        "title": "SB与EOT的（对偶）等价",
+        "page": 159,
+        "depth": 3
+      },
+      {
+        "title": "epsilon趋零时EOT约化为OT",
+        "page": 161,
+        "depth": 3
+      },
+      {
+        "title": "epsilon趋零时SB约化为OT",
+        "page": 162,
+        "depth": 3
+      },
+      {
+        "title": "扩散SDE是SB问题的最优解吗？",
+        "page": 162,
+        "depth": 2
+      },
+      {
+        "title": "扩散模型作为Schrödinger桥的特例",
+        "page": 162,
+        "depth": 3
+      },
+      {
+        "title": "扩散模型作为Schrödinger半桥",
+        "page": 163,
+        "depth": 3
+      },
+      {
+        "title": "扩散模型的ODE是OT问题的最优映射吗？",
+        "page": 164,
+        "depth": 2
+      },
+      {
+        "title": "PF-ODE流通常不是最优传输",
+        "page": 164,
+        "depth": 3
+      },
+      {
+        "title": "典范线性流和Reflow能得到OT映射吗？",
+        "page": 168,
+        "depth": 3
+      },
+      {
+        "title": "结束语",
+        "page": 170,
+        "depth": 2
+      },
+      {
+        "title": "C部：扩散模型的采样",
+        "page": 172,
+        "depth": 0
+      },
+      {
+        "title": "引导与可控生成",
+        "page": 176,
+        "depth": 1
+      },
+      {
+        "title": "序幕",
+        "page": 176,
+        "depth": 2
+      },
+      {
+        "title": "分类器引导",
+        "page": 179,
+        "depth": 2
+      },
+      {
+        "title": "分类器引导的基础",
+        "page": 179,
+        "depth": 3
+      },
+      {
+        "title": "使用CG推断",
+        "page": 180,
+        "depth": 3
+      },
+      {
+        "title": "优点与局限",
+        "page": 180,
+        "depth": 3
+      },
+      {
+        "title": "无分类器引导",
+        "page": 181,
+        "depth": 2
+      },
+      {
+        "title": "无分类器引导的基础",
+        "page": 181,
+        "depth": 3
+      },
+      {
+        "title": "CFG的训练与采样",
+        "page": 181,
+        "depth": 3
+      },
+      {
+        "title": "免训练引导",
+        "page": 182,
+        "depth": 2
+      },
+      {
+        "title": "免训练引导的概念框架",
+        "page": 183,
+        "depth": 3
+      },
+      {
+        "title": "引导采样产生什么分布？",
+        "page": 184,
+        "depth": 3
+      },
+      {
+        "title": "逆问题中免训练方法的例子",
+        "page": 185,
+        "depth": 3
+      },
+      {
+        "title": "从强化学习到用于模型对齐的直接偏好优化",
+        "page": 187,
+        "depth": 2
+      },
+      {
+        "title": "动机：绕开RLHF的困难",
+        "page": 188,
+        "depth": 3
+      },
+      {
+        "title": "RLHF：Bradley–Terry视角",
+        "page": 188,
+        "depth": 3
+      },
+      {
+        "title": "DPO框架",
+        "page": 189,
+        "depth": 3
+      },
+      {
+        "title": "Diffusion-DPO",
+        "page": 190,
+        "depth": 3
+      },
+      {
+        "title": "结束语",
+        "page": 193,
+        "depth": 2
+      },
+      {
+        "title": "用于快速扩散采样的数值求解器",
+        "page": 194,
+        "depth": 1
+      },
+      {
+        "title": "序幕",
+        "page": 194,
+        "depth": 2
+      },
+      {
+        "title": "快速采样作为数值积分",
+        "page": 194,
+        "depth": 3
+      },
+      {
+        "title": "扩散专用求解器的设计",
+        "page": 196,
+        "depth": 3
+      },
+      {
+        "title": "从数值思想到扩散采样器的路线图",
+        "page": 198,
+        "depth": 3
+      },
+      {
+        "title": "DDIM",
+        "page": 198,
+        "depth": 2
+      },
+      {
+        "title": "DDIM作为一阶扩散求解器",
+        "page": 199,
+        "depth": 3
+      },
+      {
+        "title": "与Euler类方法的关系",
+        "page": 201,
+        "depth": 3
+      },
+      {
+        "title": "（可选）DDIM最初的变分视角",
+        "page": 204,
+        "depth": 3
+      },
+      {
+        "title": "DEIS",
+        "page": 206,
+        "depth": 2
+      },
+      {
+        "title": "背景：多项式外推",
+        "page": 207,
+        "depth": 3
+      },
+      {
+        "title": "DEIS：PF-ODE积分的Lagrange多项式近似",
+        "page": 207,
+        "depth": 3
+      },
+      {
+        "title": "DDIM = AB-DEIS-0",
+        "page": 209,
+        "depth": 3
+      },
+      {
+        "title": "DPM-Solver",
+        "page": 210,
+        "depth": 2
+      },
+      {
+        "title": "DPM-Solver的洞见：以对数SNR重参数化时间",
+        "page": 210,
+        "depth": 3
+      },
+      {
+        "title": "以Taylor展开估计积分",
+        "page": 212,
+        "depth": 3
+      },
+      {
+        "title": "DPM-Solver-n的实现",
+        "page": 212,
+        "depth": 3
+      },
+      {
+        "title": "DDIM = DPM-Solver-1",
+        "page": 214,
+        "depth": 3
+      },
+      {
+        "title": "DPM-Solver与Runge–Kutta类求解器的关系",
+        "page": 214,
+        "depth": 3
+      },
+      {
+        "title": "DPM-Solver++",
+        "page": 215,
+        "depth": 2
+      },
+      {
+        "title": "从DPM-Solver到用于引导采样的DPM-Solver++",
+        "page": 215,
+        "depth": 3
+      },
+      {
+        "title": "DPM-Solver++的方法",
+        "page": 216,
+        "depth": 3
+      },
+      {
+        "title": "通过Taylor展开构造单步法",
+        "page": 216,
+        "depth": 3
+      },
+      {
+        "title": "通过复用历史构造多步法",
+        "page": 217,
+        "depth": 3
+      },
+      {
+        "title": "DPM-Solver++(2M)与DEIS的关系",
+        "page": 218,
+        "depth": 3
+      },
+      {
+        "title": "结束评论",
+        "page": 219,
+        "depth": 3
+      },
+      {
+        "title": "（可选）ParaDiGMs",
+        "page": 220,
+        "depth": 2
+      },
+      {
+        "title": "从时间步进到时间并行求解器",
+        "page": 220,
+        "depth": 3
+      },
+      {
+        "title": "ParaDiGMS的方法",
+        "page": 220,
+        "depth": 3
+      },
+      {
+        "title": "与时间步进求解器的关系",
+        "page": 222,
+        "depth": 3
+      },
+      {
+        "title": "结束语",
+        "page": 224,
+        "depth": 2
+      },
+      {
+        "title": "D部：走向快速扩散生成器的学习",
+        "page": 226,
+        "depth": 0
+      },
+      {
+        "title": "用于快速采样的蒸馏方法",
+        "page": 228,
+        "depth": 1
+      },
+      {
+        "title": "序幕",
+        "page": 228,
+        "depth": 2
+      },
+      {
+        "title": "分布层面蒸馏",
+        "page": 229,
+        "depth": 3
+      },
+      {
+        "title": "流映射层面蒸馏",
+        "page": 229,
+        "depth": 3
+      },
+      {
+        "title": "基于分布的蒸馏",
+        "page": 230,
+        "depth": 2
+      },
+      {
+        "title": "以VSD为代表的表述",
+        "page": 230,
+        "depth": 3
+      },
+      {
+        "title": "VSD的训练流程",
+        "page": 231,
+        "depth": 3
+      },
+      {
+        "title": "KL之外：一般散度及KL的特殊性",
+        "page": 232,
+        "depth": 3
+      },
+      {
+        "title": "渐进蒸馏",
+        "page": 232,
+        "depth": 2
+      },
+      {
+        "title": "PD中的蒸馏操作",
+        "page": 233,
+        "depth": 3
+      },
+      {
+        "title": "PD完整训练流程及采样",
+        "page": 234,
+        "depth": 3
+      },
+      {
+        "title": "补充讨论：局部半群匹配及推广求解器的可能",
+        "page": 234,
+        "depth": 3
+      },
+      {
+        "title": "含引导的PD",
+        "page": 235,
+        "depth": 3
+      },
+      {
+        "title": "结束语",
+        "page": 235,
+        "depth": 2
+      },
+      {
+        "title": "从头学习快速生成器",
+        "page": 236,
+        "depth": 1
+      },
+      {
+        "title": "序幕",
+        "page": 236,
+        "depth": 2
+      },
+      {
+        "title": "特殊流映射：离散时间一致性模型",
+        "page": 238,
+        "depth": 2
+      },
+      {
+        "title": "学习一致性函数的离散时间近似",
+        "page": 239,
+        "depth": 3
+      },
+      {
+        "title": "一致性模型的采样",
+        "page": 241,
+        "depth": 3
+      },
+      {
+        "title": "特殊流映射：连续时间一致性模型",
+        "page": 242,
+        "depth": 2
+      },
+      {
+        "title": "连续时间一致性模型",
+        "page": 242,
+        "depth": 3
+      },
+      {
+        "title": "训练连续时间一致性模型",
+        "page": 243,
+        "depth": 3
+      },
+      {
+        "title": "（可选）连续时间CT的实践考虑",
+        "page": 244,
+        "depth": 3
+      },
+      {
+        "title": "一般流映射：一致性轨迹模型",
+        "page": 246,
+        "depth": 2
+      },
+      {
+        "title": "用于灵活转移学习的CTM参数化",
+        "page": 247,
+        "depth": 3
+      },
+      {
+        "title": "CTM的一致性损失",
+        "page": 247,
+        "depth": 3
+      },
+      {
+        "title": "CTM的辅助损失",
+        "page": 248,
+        "depth": 3
+      },
+      {
+        "title": "CTM的灵活采样",
+        "page": 249,
+        "depth": 3
+      },
+      {
+        "title": "一般流映射：Mean Flow",
+        "page": 251,
+        "depth": 2
+      },
+      {
+        "title": "Mean Flow的建模与训练",
+        "page": 251,
+        "depth": 3
+      },
+      {
+        "title": "Mean Flow的采样",
+        "page": 252,
+        "depth": 3
+      },
+      {
+        "title": "CTM与MF的关系",
+        "page": 252,
+        "depth": 3
+      },
+      {
+        "title": "结束语",
+        "page": 254,
+        "depth": 2
+      },
+      {
+        "title": "尾声与展望",
+        "page": 258,
+        "depth": 0
+      },
+      {
+        "title": "统一原理与未来之路",
+        "page": 260,
+        "depth": 1
+      },
+      {
+        "title": "密度输运的骨架",
+        "page": 260,
+        "depth": 2
+      },
+      {
+        "title": "超越连续状态：离散空间上的概率演化",
+        "page": 262,
+        "depth": 2
+      },
+      {
+        "title": "离散时间转移",
+        "page": 263,
+        "depth": 3
+      },
+      {
+        "title": "连续时间极限：主方程",
+        "page": 266,
+        "depth": 3
+      },
+      {
+        "title": "逆向建模的三种视角",
+        "page": 268,
+        "depth": 3
+      },
+      {
+        "title": "哪些相似，哪些有实质差别？",
+        "page": 272,
+        "depth": 3
+      },
+      {
+        "title": "全书结束语",
+        "page": 273,
+        "depth": 2
+      },
+      {
+        "title": "附录",
+        "page": 276,
+        "depth": 0
+      },
+      {
+        "title": "微分方程速成",
+        "page": 278,
+        "depth": 1
+      },
+      {
+        "title": "常微分方程基础",
+        "page": 278,
+        "depth": 2
+      },
+      {
+        "title": "常微分方程的直观理解",
+        "page": 278,
+        "depth": 3
+      },
+      {
+        "title": "常微分方程的存在与唯一性",
+        "page": 279,
+        "depth": 3
+      },
+      {
+        "title": "指数积分因子",
+        "page": 281,
+        "depth": 3
+      },
+      {
+        "title": "常微分方程的数值求解器",
+        "page": 282,
+        "depth": 3
+      },
+      {
+        "title": "代表性数值求解器",
+        "page": 283,
+        "depth": 3
+      },
+      {
+        "title": "随机微分方程基础",
+        "page": 284,
+        "depth": 2
+      },
+      {
+        "title": "从ODE到SDE：直观引入",
+        "page": 284,
+        "depth": 3
+      },
+      {
+        "title": "进一步解释SDE式",
+        "page": 285,
+        "depth": 3
+      },
+      {
+        "title": "SDE的一种数值求解器",
+        "page": 286,
+        "depth": 3
+      },
+      {
+        "title": "密度演化：从变量变换到Fokker–Planck",
+        "page": 288,
+        "depth": 1
+      },
+      {
+        "title": "变量变换公式：从确定性映射到随机流",
+        "page": 288,
+        "depth": 2
+      },
+      {
+        "title": "确定性映射的变量变换公式",
+        "page": 288,
+        "depth": 3
+      },
+      {
+        "title": "连续时间极限：连续性方程",
+        "page": 290,
+        "depth": 3
+      },
+      {
+        "title": "随机过程：Fokker–Planck方程",
+        "page": 292,
+        "depth": 3
+      },
+      {
+        "title": "连续性方程的直觉",
+        "page": 292,
+        "depth": 2
+      },
+      {
+        "title": "连续性方程的物理解释",
+        "page": 293,
+        "depth": 3
+      },
+      {
+        "title": "从守恒律推导连续性方程",
+        "page": 293,
+        "depth": 3
+      },
+      {
+        "title": "（可选）以Wasserstein梯度流理解分布层面的训练",
+        "page": 294,
+        "depth": 2
+      },
+      {
+        "title": "扩散模型的幕后：Itô微积分与Girsanov定理",
+        "page": 298,
+        "depth": 1
+      },
+      {
+        "title": "Itô公式：随机过程的链式法则",
+        "page": 298,
+        "depth": 2
+      },
+      {
+        "title": "动机：为何需要特殊链式法则？",
+        "page": 299,
+        "depth": 3
+      },
+      {
+        "title": "由Taylor展开推导一维Itô公式",
+        "page": 299,
+        "depth": 3
+      },
+      {
+        "title": "Itô公式：SDE的链式法则",
+        "page": 300,
+        "depth": 3
+      },
+      {
+        "title": "应用：推导Fokker–Planck方程",
+        "page": 301,
+        "depth": 3
+      },
+      {
+        "title": "应用：线性SDE的闭式解",
+        "page": 301,
+        "depth": 3
+      },
+      {
+        "title": "测度的变量变换：扩散模型中的Girsanov定理",
+        "page": 303,
+        "depth": 2
+      },
+      {
+        "title": "Girsanov定理：连接似然训练与得分匹配",
+        "page": 303,
+        "depth": 3
+      },
+      {
+        "title": "补充材料与证明",
+        "page": 306,
+        "depth": 1
+      },
+      {
+        "title": "变分视角",
+        "page": 306,
+        "depth": 2
+      },
+      {
+        "title": "定理2.2.1：边缘与条件KL最小化的等价性",
+        "page": 306,
+        "depth": 3
+      },
+      {
+        "title": "定理2.2.3：扩散模型的ELBO",
+        "page": 307,
+        "depth": 3
+      },
+      {
+        "title": "得分视角",
+        "page": 308,
+        "depth": 2
+      },
+      {
+        "title": "命题3.2.1：通过积分分部得到可解得分匹配",
+        "page": 308,
+        "depth": 3
+      },
+      {
+        "title": "定理3.3.1：SM与DSM最小化等价",
+        "page": 308,
+        "depth": 3
+      },
+      {
+        "title": "引理3.3.2：Tweedie公式",
+        "page": 309,
+        "depth": 3
+      },
+      {
+        "title": "Stein恒等式与SURE替代目标",
+        "page": 310,
+        "depth": 3
+      },
+      {
+        "title": "定理4.2.1：通过Fokker–Planck对齐边缘",
+        "page": 311,
+        "depth": 3
+      },
+      {
+        "title": "命题4.3.1：SM与DSM的最小化解",
+        "page": 312,
+        "depth": 3
+      },
+      {
+        "title": "Gaussian得分的闭式公式",
+        "page": 312,
+        "depth": 3
+      },
+      {
+        "title": "流视角",
+        "page": 313,
+        "depth": 2
+      },
+      {
+        "title": "引理5.1.1：瞬时变量变换",
+        "page": 313,
+        "depth": 3
+      },
+      {
+        "title": "定理5.2.2：质量守恒判据",
+        "page": 313,
+        "depth": 3
+      },
+      {
+        "title": "理论补充：统一且系统的扩散模型视角",
+        "page": 314,
+        "depth": 2
+      },
+      {
+        "title": "命题6.3.1：参数化的等价性",
+        "page": 314,
+        "depth": 3
+      },
+      {
+        "title": "理论补充：学习快速扩散式生成器",
+        "page": 315,
+        "depth": 2
+      },
+      {
+        "title": "知识蒸馏损失是原式(10.1.4)一般框架的实例",
+        "page": 315,
+        "depth": 3
+      },
+      {
+        "title": "定理11.2.1：CM与CT相差至多二阶小量",
+        "page": 315,
+        "depth": 3
+      },
+      {
+        "title": "命题11.3.1：CT梯度的连续时间极限",
+        "page": 316,
+        "depth": 3
+      },
+      {
+        "title": "（可选）阐明扩散模型（EDM）",
+        "page": 317,
+        "depth": 2
+      },
+      {
+        "title": "神经网络干净预测器的设计准则",
+        "page": 317,
+        "depth": 3
+      },
+      {
+        "title": "常见EDM特例：单位信号系数、线性噪声尺度",
+        "page": 318,
+        "depth": 3
+      },
+      {
+        "title": "参考文献",
+        "page": 320,
+        "depth": 1
+      }
+    ],
+    "contentsFile": 0,
+    "contentsNote": "目录链接直达中文译本对应的 PDF 页。"
+  },
+  "optimal-transport-for-machine-learners": {
+    "summary": "Gabriel Peyré 从离散点云匹配出发，介绍 Monge 与 Kantorovich 问题、Wasserstein 几何、熵正则化与 Sinkhorn 算法，再讨论动力学输运、梯度流、统计学习和生成建模。中文译本依据 2026 年修订的 arXiv:2505.06589v3。",
+    "contents": [
+      {
+        "title": "摘要",
+        "page": 3,
+        "depth": 0
+      },
+      {
+        "title": "致谢",
+        "page": 4,
+        "depth": 0
+      },
+      {
+        "title": "点云之间的最优匹配",
+        "page": 9,
+        "depth": 0
+      },
+      {
+        "title": "离散点的 Monge 问题",
+        "page": 9,
+        "depth": 1
+      },
+      {
+        "title": "匈牙利算法",
+        "page": 16,
+        "depth": 1
+      },
+      {
+        "title": "测度之间的 Monge 问题",
+        "page": 20,
+        "depth": 0
+      },
+      {
+        "title": "测度",
+        "page": 20,
+        "depth": 1
+      },
+      {
+        "title": "推前",
+        "page": 23,
+        "depth": 1
+      },
+      {
+        "title": "Monge 的表述",
+        "page": 25,
+        "depth": 1
+      },
+      {
+        "title": "Monge 映射的存在性与唯一性",
+        "page": 29,
+        "depth": 1
+      },
+      {
+        "title": "平方欧氏代价以外的代价",
+        "page": 35,
+        "depth": 1
+      },
+      {
+        "title": "一维输运与分位数",
+        "page": 37,
+        "depth": 1
+      },
+      {
+        "title": "高斯测度与 Bures 度量",
+        "page": 45,
+        "depth": 1
+      },
+      {
+        "title": "Kantorovich 松弛",
+        "page": 53,
+        "depth": 0
+      },
+      {
+        "title": "离散松弛",
+        "page": 53,
+        "depth": 1
+      },
+      {
+        "title": "线性规划算法",
+        "page": 64,
+        "depth": 1
+      },
+      {
+        "title": "任意测度的松弛",
+        "page": 65,
+        "depth": 1
+      },
+      {
+        "title": "凸函数锥与 Monge 间隙",
+        "page": 71,
+        "depth": 1
+      },
+      {
+        "title": "c-循环单调性",
+        "page": 73,
+        "depth": 1
+      },
+      {
+        "title": "Wasserstein 空间",
+        "page": 76,
+        "depth": 0
+      },
+      {
+        "title": "Wasserstein 距离",
+        "page": 76,
+        "depth": 1
+      },
+      {
+        "title": "拓扑与应用",
+        "page": 82,
+        "depth": 1
+      },
+      {
+        "title": "分布鲁棒性与 W-infinity",
+        "page": 87,
+        "depth": 1
+      },
+      {
+        "title": "Wasserstein 空间上从测度到向量的映射",
+        "page": 89,
+        "depth": 1
+      },
+      {
+        "title": "Wasserstein 空间上从测度到测度的映射",
+        "page": 91,
+        "depth": 1
+      },
+      {
+        "title": "对偶问题",
+        "page": 96,
+        "depth": 0
+      },
+      {
+        "title": "离散对偶",
+        "page": 96,
+        "depth": 1
+      },
+      {
+        "title": "一般表述",
+        "page": 97,
+        "depth": 1
+      },
+      {
+        "title": "c-变换",
+        "page": 100,
+        "depth": 1
+      },
+      {
+        "title": "半离散输运与 W1",
+        "page": 105,
+        "depth": 0
+      },
+      {
+        "title": "半对偶",
+        "page": 105,
+        "depth": 1
+      },
+      {
+        "title": "拍卖算法",
+        "page": 106,
+        "depth": 1
+      },
+      {
+        "title": "半离散输运",
+        "page": 110,
+        "depth": 1
+      },
+      {
+        "title": "最优量化",
+        "page": 114,
+        "depth": 1
+      },
+      {
+        "title": "Wasserstein-1 范数",
+        "page": 120,
+        "depth": 1
+      },
+      {
+        "title": "散度与对偶范数",
+        "page": 126,
+        "depth": 0
+      },
+      {
+        "title": "对偶范数（积分概率度量）",
+        "page": 126,
+        "depth": 1
+      },
+      {
+        "title": "再生核 Hilbert 空间的对偶范数与最大均值差异",
+        "page": 128,
+        "depth": 1
+      },
+      {
+        "title": "φ-散度",
+        "page": 130,
+        "depth": 1
+      },
+      {
+        "title": "GAN 的对偶表述",
+        "page": 134,
+        "depth": 1
+      },
+      {
+        "title": "熵正则化与 Sinkhorn 算法",
+        "page": 137,
+        "depth": 0
+      },
+      {
+        "title": "离散测度的熵正则化",
+        "page": 137,
+        "depth": 1
+      },
+      {
+        "title": "Sinkhorn 算法",
+        "page": 139,
+        "depth": 1
+      },
+      {
+        "title": "用相对熵重新表述",
+        "page": 143,
+        "depth": 1
+      },
+      {
+        "title": "一般表述",
+        "page": 146,
+        "depth": 1
+      },
+      {
+        "title": "Sinkhorn 对偶问题",
+        "page": 151,
+        "depth": 1
+      },
+      {
+        "title": "依赖边缘的问题",
+        "page": 156,
+        "depth": 1
+      },
+      {
+        "title": "热核与 Hopf–Cole 变换",
+        "page": 158,
+        "depth": 1
+      },
+      {
+        "title": "其他凸正则项",
+        "page": 162,
+        "depth": 1
+      },
+      {
+        "title": "Sinkhorn 散度",
+        "page": 166,
+        "depth": 1
+      },
+      {
+        "title": "复数 epsilon",
+        "page": 170,
+        "depth": 1
+      },
+      {
+        "title": "熵正则化：收敛性",
+        "page": 173,
+        "depth": 0
+      },
+      {
+        "title": "Sinkhorn 收敛性：Bregman 视角",
+        "page": 173,
+        "depth": 1
+      },
+      {
+        "title": "Sinkhorn 收敛性：单调性视角",
+        "page": 177,
+        "depth": 1
+      },
+      {
+        "title": "Sinkhorn 收敛性：稳健的次线性速率",
+        "page": 179,
+        "depth": 1
+      },
+      {
+        "title": "Sinkhorn 收敛性：Hilbert 度量下的线性速率",
+        "page": 181,
+        "depth": 1
+      },
+      {
+        "title": "局部收敛性分析与加速",
+        "page": 186,
+        "depth": 1
+      },
+      {
+        "title": "高斯分布之间的熵正则化最优输运",
+        "page": 191,
+        "depth": 1
+      },
+      {
+        "title": "连续 epsilon-Sinkhorn 流",
+        "page": 194,
+        "depth": 1
+      },
+      {
+        "title": "统计最优输运",
+        "page": 196,
+        "depth": 0
+      },
+      {
+        "title": "大数定律与中心极限定理",
+        "page": 196,
+        "depth": 1
+      },
+      {
+        "title": "样本复杂度",
+        "page": 199,
+        "depth": 1
+      },
+      {
+        "title": "最优输运的偏差与方差",
+        "page": 210,
+        "depth": 1
+      },
+      {
+        "title": "用草图实现线性时间 Sinkhorn",
+        "page": 212,
+        "depth": 1
+      },
+      {
+        "title": "广义 Wasserstein 距离",
+        "page": 220,
+        "depth": 0
+      },
+      {
+        "title": "非平衡最优输运",
+        "page": 220,
+        "depth": 1
+      },
+      {
+        "title": "切片 Wasserstein 距离",
+        "page": 232,
+        "depth": 1
+      },
+      {
+        "title": "商 Wasserstein 距离与 Wasserstein–Procrustes 距离",
+        "page": 243,
+        "depth": 1
+      },
+      {
+        "title": "向量分位数与线性最优输运",
+        "page": 246,
+        "depth": 1
+      },
+      {
+        "title": "谱 Wasserstein 距离与鲁棒 Wasserstein 距离",
+        "page": 250,
+        "depth": 1
+      },
+      {
+        "title": "条件 Wasserstein 距离",
+        "page": 252,
+        "depth": 1
+      },
+      {
+        "title": "广义最优输运问题",
+        "page": 255,
+        "depth": 0
+      },
+      {
+        "title": "最优输运重心",
+        "page": 255,
+        "depth": 1
+      },
+      {
+        "title": "多边缘最优输运",
+        "page": 268,
+        "depth": 1
+      },
+      {
+        "title": "低秩最优输运",
+        "page": 275,
+        "depth": 1
+      },
+      {
+        "title": "容量约束最优输运",
+        "page": 277,
+        "depth": 1
+      },
+      {
+        "title": "度量学习与逆最优输运",
+        "page": 281,
+        "depth": 1
+      },
+      {
+        "title": "最优输运损失的求导",
+        "page": 281,
+        "depth": 2
+      },
+      {
+        "title": "逆最优输运",
+        "page": 282,
+        "depth": 2
+      },
+      {
+        "title": "弱最优输运",
+        "page": 284,
+        "depth": 1
+      },
+      {
+        "title": "鞅最优输运",
+        "page": 288,
+        "depth": 2
+      },
+      {
+        "title": "超越测度之间的比较",
+        "page": 291,
+        "depth": 0
+      },
+      {
+        "title": "向量值与矩阵值测度",
+        "page": 291,
+        "depth": 1
+      },
+      {
+        "title": "Wasserstein 空间上的 Wasserstein 距离",
+        "page": 295,
+        "depth": 1
+      },
+      {
+        "title": "Gromov–Wasserstein",
+        "page": 298,
+        "depth": 1
+      },
+      {
+        "title": "量子最优输运",
+        "page": 320,
+        "depth": 1
+      },
+      {
+        "title": "动态时间规整",
+        "page": 329,
+        "depth": 1
+      },
+      {
+        "title": "动态最优输运",
+        "page": 333,
+        "depth": 0
+      },
+      {
+        "title": "测度空间上的演化",
+        "page": 333,
+        "depth": 1
+      },
+      {
+        "title": "最优输运的 Benamou–Brenier 动态表述",
+        "page": 336,
+        "depth": 1
+      },
+      {
+        "title": "路径空间上的 Schrödinger 问题",
+        "page": 340,
+        "depth": 1
+      },
+      {
+        "title": "广义动态 Wasserstein 距离",
+        "page": 344,
+        "depth": 1
+      },
+      {
+        "title": "非局部 Wasserstein 距离",
+        "page": 352,
+        "depth": 1
+      },
+      {
+        "title": "动态非平衡 Wasserstein 距离",
+        "page": 356,
+        "depth": 1
+      },
+      {
+        "title": "变分平均场博弈",
+        "page": 358,
+        "depth": 1
+      },
+      {
+        "title": "Wasserstein 梯度流",
+        "page": 362,
+        "depth": 0
+      },
+      {
+        "title": "最小化运动与 Wasserstein 梯度",
+        "page": 362,
+        "depth": 1
+      },
+      {
+        "title": "测地凸性与收敛性",
+        "page": 373,
+        "depth": 1
+      },
+      {
+        "title": "用最优输运推导泛函不等式",
+        "page": 386,
+        "depth": 1
+      },
+      {
+        "title": "作为 Wasserstein 流的两层 MLP 训练",
+        "page": 394,
+        "depth": 1
+      },
+      {
+        "title": "广义动力学 Wasserstein 流",
+        "page": 398,
+        "depth": 1
+      },
+      {
+        "title": "非局部 Wasserstein 流",
+        "page": 404,
+        "depth": 1
+      },
+      {
+        "title": "动力学非平衡最优输运与 WFR 流",
+        "page": 407,
+        "depth": 1
+      },
+      {
+        "title": "无限深宽 ResNet 的条件 Wasserstein 训练",
+        "page": 408,
+        "depth": 1
+      },
+      {
+        "title": "二阶动量流",
+        "page": 411,
+        "depth": 1
+      },
+      {
+        "title": "基于输运的生成模型",
+        "page": 417,
+        "depth": 0
+      },
+      {
+        "title": "基于流匹配的生成模型",
+        "page": 417,
+        "depth": 1
+      },
+      {
+        "title": "单步生成模型",
+        "page": 425,
+        "depth": 1
+      },
+      {
+        "title": "矩测度",
+        "page": 431,
+        "depth": 1
+      },
+      {
+        "title": "Transformer 的深度演化",
+        "page": 434,
+        "depth": 1
+      },
+      {
+        "title": "高斯流形上的流",
+        "page": 440,
+        "depth": 1
+      },
+      {
+        "title": "结语",
+        "page": 452,
+        "depth": 0
+      },
+      {
+        "title": "记号表",
+        "page": 492,
+        "depth": 0
+      },
+      {
+        "title": "索引",
+        "page": 501,
+        "depth": 0
+      }
+    ],
+    "contentsFile": 0,
+    "contentsNote": "目录链接直达中文译本对应的 PDF 页。"
+  },
+  "an-energy-based-perspective-on-machine-learning": {
+    "summary": "本教程用能量函数、推断程序和学习方法三个要素描述能量模型，介绍采样、变分推断和对比式学习目标，并用这一框架串联判别建模、生成建模、表征学习、强化学习、规划和推理时计算。中文译本依据 arXiv:2611.14383v1。",
+    "contents": [
+      {
+        "title": "引言",
+        "page": 4,
+        "depth": 0
+      },
+      {
+        "title": "能量模型简介",
+        "page": 4,
+        "depth": 0
+      },
+      {
+        "title": "能量模型",
+        "page": 4,
+        "depth": 1
+      },
+      {
+        "title": "从能量模型到广义最大熵",
+        "page": 6,
+        "depth": 1
+      },
+      {
+        "title": "能量模型的适应性与可组合性",
+        "page": 7,
+        "depth": 1
+      },
+      {
+        "title": "能量模型的推断",
+        "page": 10,
+        "depth": 1
+      },
+      {
+        "title": "能量模型的学习",
+        "page": 12,
+        "depth": 1
+      },
+      {
+        "title": "对比学习的统一视角",
+        "page": 17,
+        "depth": 1
+      },
+      {
+        "title": "判别模型",
+        "page": 19,
+        "depth": 0
+      },
+      {
+        "title": "逻辑回归与条件随机场",
+        "page": 19,
+        "depth": 1
+      },
+      {
+        "title": "结构化预测能量网络",
+        "page": 20,
+        "depth": 1
+      },
+      {
+        "title": "生成模型",
+        "page": 21,
+        "depth": 0
+      },
+      {
+        "title": "生成对抗网络",
+        "page": 21,
+        "depth": 1
+      },
+      {
+        "title": "归一化流",
+        "page": 22,
+        "depth": 1
+      },
+      {
+        "title": "扩散模型与流模型",
+        "page": 23,
+        "depth": 1
+      },
+      {
+        "title": "能量启发模型",
+        "page": 26,
+        "depth": 1
+      },
+      {
+        "title": "深度平衡模型",
+        "page": 27,
+        "depth": 1
+      },
+      {
+        "title": "作为近似祖先采样器的自回归模型",
+        "page": 28,
+        "depth": 1
+      },
+      {
+        "title": "表征学习",
+        "page": 30,
+        "depth": 0
+      },
+      {
+        "title": "对比表征学习",
+        "page": 30,
+        "depth": 1
+      },
+      {
+        "title": "Word2vec",
+        "page": 32,
+        "depth": 1
+      },
+      {
+        "title": "BERT",
+        "page": 33,
+        "depth": 1
+      },
+      {
+        "title": "扩散表征",
+        "page": 33,
+        "depth": 1
+      },
+      {
+        "title": "由表征导出的判定模型",
+        "page": 35,
+        "depth": 1
+      },
+      {
+        "title": "能量模型在强化学习与规划中的应用",
+        "page": 36,
+        "depth": 0
+      },
+      {
+        "title": "自然导出的能量模型策略",
+        "page": 37,
+        "depth": 1
+      },
+      {
+        "title": "能量模型策略的强化学习",
+        "page": 38,
+        "depth": 1
+      },
+      {
+        "title": "用能量模型做逆强化学习",
+        "page": 39,
+        "depth": 1
+      },
+      {
+        "title": "用能量世界模型做强化学习",
+        "page": 41,
+        "depth": 1
+      },
+      {
+        "title": "用轨迹能量模型规划",
+        "page": 43,
+        "depth": 1
+      },
+      {
+        "title": "推断时计算",
+        "page": 46,
+        "depth": 0
+      },
+      {
+        "title": "验证器定义目标",
+        "page": 46,
+        "depth": 1
+      },
+      {
+        "title": "目标分布的采样器",
+        "page": 47,
+        "depth": 1
+      },
+      {
+        "title": "组合推理",
+        "page": 49,
+        "depth": 1
+      },
+      {
+        "title": "摊销推断时计算",
+        "page": 50,
+        "depth": 1
+      },
+      {
+        "title": "考虑采样的 N 选优微调",
+        "page": 51,
+        "depth": 1
+      },
+      {
+        "title": "讨论",
+        "page": 53,
+        "depth": 0
+      },
+      {
+        "title": "方法总览",
+        "page": 68,
+        "depth": 0
+      }
+    ],
+    "contentsFile": 0,
+    "contentsNote": "目录链接直达中文译本对应的 PDF 页。"
   }
 }
