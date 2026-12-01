@@ -531,5 +531,32 @@
         "size": "4.3 MB"
       }
     ]
+  },
+  {
+    "zh": "模式识别与机器学习",
+    "en": "Pattern Recognition and Machine Learning",
+    "field": "概率建模与机器学习",
+    "date": "2026-12-02",
+    "scope": "英文原版 · 马春鹏中文译本（14 章及附录 A–E）",
+    "author": "Christopher M. Bishop",
+    "year": "2006",
+    "cover": "/covers/pattern-recognition-and-machine-learning.jpg",
+    "original": "https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/",
+    "sourceLabel": "微软研究院原著页",
+    "os": "Springer",
+    "ts": "PDF",
+    "category": "AI",
+    "downloads": [
+      {
+        "label": "英文原版",
+        "url": "/pdfs/pattern-recognition-and-machine-learning-en.pdf",
+        "size": "17.3 MB"
+      },
+      {
+        "label": "中文译本（马春鹏）",
+        "url": "/pdfs/pattern-recognition-and-machine-learning-zh.pdf",
+        "size": "11.7 MB"
+      }
+    ]
   }
 ]
