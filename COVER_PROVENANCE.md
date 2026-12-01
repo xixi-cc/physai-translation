@@ -38,3 +38,4 @@
 | 机器学习的能量视角 | an-energy-based-perspective-on-machine-learning.jpg | 译本首页降级封面 | [原著或作者项目页](https://energy-based-model.github.io/) | 作者站将此作列为 arXiv 教程，未见可核实的正式封面。使用同版中文译本第 1 页等比渲染。 |
 | 广义全局对称性讲义：原理与应用 | `generalized-global-symmetries.jpg` | 出版社正式封面 | [Springer 图书页](https://link.springer.com/book/10.1007/978-3-032-00022-4) | Springer 2025 年第 1 版（电子 ISBN 978-3-032-00022-4），取同版原著 PDF 第 1 页完整封面，等比渲染。 |
 | 模式识别与机器学习 | pattern-recognition-and-machine-learning.jpg | 出版社正式封面 | [Springer 图书页](https://link.springer.com/book/9780387310732) · [封面原图](https://media.springernature.com/w306/springer-static/cover/book/978-0-387-31073-2.jpg) | Springer 2006 年版，ISBN 978-0-387-31073-2，与本站英文原版对应。 |
+| 苏建林博客文章精选 | `su-jianlin-blog-selections.jpg` | 该汇编 PDF 首页 | [数译 v2 资料页](https://mathtranslations.org/notes/110/) · [科学空间](https://spaces.ac.cn/) | 原博客文章无统一正式书封。使用用户提供的 v2 汇编第 1 页完整等比渲染，保留 PDF 原题与原作者署名。PDF SHA-256 `ef7a539f576e135db97ac2fbed0f8b52a63ce4d3878e7d2f0cdf7af7f110477f`。 |

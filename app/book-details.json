@@ -36382,5 +36382,1007 @@
     ],
     "contentsFile": 1,
     "contentsNote": "目录链接直达马春鹏中文译本的对应章节。"
+  },
+  "su-jianlin-blog-selections": {
+    "summary": "本书选编了苏剑林在「科学空间」发表的 197 篇文章，涵盖数学工具、优化、损失函数、生成与扩散模型、训练调参、Muon 与流形优化、Transformer 和序列模型。PDF 原题为《AI 数学研究精选》，由 libinyam 编排、重排并发布于数译（mathtranslations.org/notes/110/）。各篇原文链接见 PDF，原博客文章采用 CC BY-NC-ND 2.5 中国大陆许可（creativecommons.org/licenses/by-nc-nd/2.5/cn/），此处供署名、非商业学习交流。",
+    "contents": [
+      {
+        "title": "编者说明",
+        "page": 2,
+        "depth": 0
+      },
+      {
+        "title": "1 数学基本技艺(A Mathematical Trivium)",
+        "page": 11,
+        "depth": 0
+      },
+      {
+        "title": "2 变分法的一个技巧及其“误用”",
+        "page": 19,
+        "depth": 0
+      },
+      {
+        "title": "3 借助变分法变换坐标",
+        "page": 22,
+        "depth": 0
+      },
+      {
+        "title": "4 积分估计的极值原理——变分原理的初级版本",
+        "page": 26,
+        "depth": 0
+      },
+      {
+        "title": "5 梯度下降和EM算法：系出同源，一脉相承",
+        "page": 29,
+        "depth": 0
+      },
+      {
+        "title": "6 从最大似然到EM算法：一致的理解方式",
+        "page": 37,
+        "depth": 0
+      },
+      {
+        "title": "7 寻求一个光滑的最大值函数",
+        "page": 44,
+        "depth": 0
+      },
+      {
+        "title": "8 函数光滑化杂谈：不可导函数的可导逼近",
+        "page": 47,
+        "depth": 0
+      },
+      {
+        "title": "9 Mitchell近似：乘法变为加法，误差不超过1/9",
+        "page": 51,
+        "depth": 0
+      },
+      {
+        "title": "10 低秩近似之路（一）：伪逆",
+        "page": 58,
+        "depth": 0
+      },
+      {
+        "title": "11 低秩近似之路（二）：SVD",
+        "page": 64,
+        "depth": 0
+      },
+      {
+        "title": "12 低秩近似之路（三）：CR",
+        "page": 73,
+        "depth": 0
+      },
+      {
+        "title": "13 低秩近似之路（四）：ID",
+        "page": 78,
+        "depth": 0
+      },
+      {
+        "title": "14 低秩近似之路（五）：CUR",
+        "page": 84,
+        "depth": 0
+      },
+      {
+        "title": "15 梯度流：探索通向最小值之路",
+        "page": 90,
+        "depth": 0
+      },
+      {
+        "title": "16 从动力学角度看优化算法（一）：从SGD到动量加速",
+        "page": 95,
+        "depth": 0
+      },
+      {
+        "title": "17 从动力学角度看优化算法（二）：自适应学习率算法",
+        "page": 104,
+        "depth": 0
+      },
+      {
+        "title": "18 从动力学角度看优化算法（三）：一个更整体的视角",
+        "page": 109,
+        "depth": 0
+      },
+      {
+        "title": "19 从动力学角度看优化算法（四）：GAN的第三个阶段",
+        "page": 116,
+        "depth": 0
+      },
+      {
+        "title": "20 从动力学角度看优化算法（五）：为什么学习率不宜过小？",
+        "page": 131,
+        "depth": 0
+      },
+      {
+        "title": "21 从动力学角度看优化算法（六）：为什么SimSiam不退化？",
+        "page": 134,
+        "depth": 0
+      },
+      {
+        "title": "22 从动力学角度看优化算法（七）：SGD  SVM？",
+        "page": 140,
+        "depth": 0
+      },
+      {
+        "title": "23 为什么梯度裁剪能加速训练过程？一个简明的分析",
+        "page": 144,
+        "depth": 0
+      },
+      {
+        "title": "24 指数梯度下降 + 元学习 = 自适应学习率",
+        "page": 148,
+        "depth": 0
+      },
+      {
+        "title": "25 殊途同归的策略梯度与零阶优化",
+        "page": 151,
+        "depth": 0
+      },
+      {
+        "title": "26 从采样看优化：可导优化与不可导优化的统一视角",
+        "page": 159,
+        "depth": 0
+      },
+      {
+        "title": "27 从几何视角来理解模型参数的初始化策略",
+        "page": 164,
+        "depth": 0
+      },
+      {
+        "title": "28 基于Amos优化器思想推导出来的一些“炼丹策略”",
+        "page": 167,
+        "depth": 0
+      },
+      {
+        "title": "29 对抗训练浅谈：意义、方法和思考（附Keras实现）",
+        "page": 174,
+        "depth": 0
+      },
+      {
+        "title": "30 从loss的硬截断、软化到focal loss",
+        "page": 184,
+        "depth": 0
+      },
+      {
+        "title": "31 将“Softmax+交叉熵”推广到多标签分类问题",
+        "page": 188,
+        "depth": 0
+      },
+      {
+        "title": "32 不成功的尝试：将多标签交叉熵推广到“n个m分类”上去",
+        "page": 194,
+        "depth": 0
+      },
+      {
+        "title": "33 通向概率分布之路：盘点Softmax及其替代品",
+        "page": 197,
+        "depth": 0
+      },
+      {
+        "title": "34 通向最优分布之路：概率空间的最小化",
+        "page": 209,
+        "depth": 0
+      },
+      {
+        "title": "35 SquarePlus：可能是运算最简单的ReLU光滑近似",
+        "page": 219,
+        "depth": 0
+      },
+      {
+        "title": "36 GELU的两个初等函数近似是怎么来的",
+        "page": 223,
+        "depth": 0
+      },
+      {
+        "title": "37 ReLU/GeLU/Swish的一个恒等式",
+        "page": 228,
+        "depth": 0
+      },
+      {
+        "title": "38 Softmax后传：寻找Top-K的光滑近似",
+        "page": 229,
+        "depth": 0
+      },
+      {
+        "title": "39 注意力和Softmax的两点有趣发现：鲁棒性和信息量",
+        "page": 237,
+        "depth": 0
+      },
+      {
+        "title": "40 “噪声对比估计”杂谈：曲径通幽之妙",
+        "page": 239,
+        "depth": 0
+      },
+      {
+        "title": "41 漫谈重参数：从正态分布到Gumbel Softmax",
+        "page": 244,
+        "depth": 0
+      },
+      {
+        "title": "42 变分自编码器（一）：原来是这么一回事",
+        "page": 253,
+        "depth": 0
+      },
+      {
+        "title": "43 变分自编码器（二）：从贝叶斯观点出发",
+        "page": 265,
+        "depth": 0
+      },
+      {
+        "title": "44 变分自编码器（三）：这样做为什么能成？",
+        "page": 273,
+        "depth": 0
+      },
+      {
+        "title": "45 变分自编码器（四）：一步到位的聚类方案",
+        "page": 281,
+        "depth": 0
+      },
+      {
+        "title": "46 变分自编码器（五）：VAE + BN = 更好的VAE",
+        "page": 305,
+        "depth": 0
+      },
+      {
+        "title": "47 变分自编码器（六）：从几何视角来理解VAE的尝试",
+        "page": 310,
+        "depth": 0
+      },
+      {
+        "title": "48 变分自编码器（七）：球面上的VAE（vMF-VAE）",
+        "page": 315,
+        "depth": 0
+      },
+      {
+        "title": "49 变分自编码器（八）：估计样本概率密度",
+        "page": 321,
+        "depth": 0
+      },
+      {
+        "title": "50 变分自编码器 = 最小化先验分布 + 最大化互信息",
+        "page": 324,
+        "depth": 0
+      },
+      {
+        "title": "51 用变分推断统一理解生成模型（VAE、GAN、AAE、ALI）",
+        "page": 326,
+        "depth": 0
+      },
+      {
+        "title": "52 f-GAN简介：GAN模型的生产车间",
+        "page": 336,
+        "depth": 0
+      },
+      {
+        "title": "53 Designing GANs：又一个GAN生产车间",
+        "page": 342,
+        "depth": 0
+      },
+      {
+        "title": "54 从Wasserstein距离、对偶理论到WGAN",
+        "page": 350,
+        "depth": 0
+      },
+      {
+        "title": "55 测试函数法推导连续性方程和Fokker-Planck方程",
+        "page": 365,
+        "depth": 0
+      },
+      {
+        "title": "56 生成扩散模型漫谈（一）：DDPM = 拆楼 + 建楼",
+        "page": 369,
+        "depth": 0
+      },
+      {
+        "title": "57 生成扩散模型漫谈（二）：DDPM = 自回归式VAE",
+        "page": 377,
+        "depth": 0
+      },
+      {
+        "title": "58 生成扩散模型漫谈（三）：DDPM = 贝叶斯 + 去噪",
+        "page": 384,
+        "depth": 0
+      },
+      {
+        "title": "59 生成扩散模型漫谈（四）：DDIM = 高观点DDPM",
+        "page": 389,
+        "depth": 0
+      },
+      {
+        "title": "60 生成扩散模型漫谈（五）：一般框架之SDE篇",
+        "page": 396,
+        "depth": 0
+      },
+      {
+        "title": "61 生成扩散模型漫谈（六）：一般框架之ODE篇",
+        "page": 402,
+        "depth": 0
+      },
+      {
+        "title": "62 生成扩散模型漫谈（七）：最优扩散方差估计（上）",
+        "page": 407,
+        "depth": 0
+      },
+      {
+        "title": "63 生成扩散模型漫谈（八）：最优扩散方差估计（下）",
+        "page": 413,
+        "depth": 0
+      },
+      {
+        "title": "64 生成扩散模型漫谈（九）：条件控制生成结果",
+        "page": 417,
+        "depth": 0
+      },
+      {
+        "title": "65 生成扩散模型漫谈（十）：统一扩散模型（理论篇）",
+        "page": 423,
+        "depth": 0
+      },
+      {
+        "title": "66 生成扩散模型漫谈（十一）：统一扩散模型（应用篇）",
+        "page": 430,
+        "depth": 0
+      },
+      {
+        "title": "67 生成扩散模型漫谈（十二）：“硬刚”扩散ODE",
+        "page": 436,
+        "depth": 0
+      },
+      {
+        "title": "68 生成扩散模型漫谈（十三）：从万有引力到扩散模型",
+        "page": 441,
+        "depth": 0
+      },
+      {
+        "title": "69 生成扩散模型漫谈（十四）：构建ODE的一般步骤（上）",
+        "page": 452,
+        "depth": 0
+      },
+      {
+        "title": "70 生成扩散模型漫谈（十五）：构建ODE的一般步骤（中）",
+        "page": 461,
+        "depth": 0
+      },
+      {
+        "title": "71 生成扩散模型漫谈（十六）：W距离  得分匹配",
+        "page": 469,
+        "depth": 0
+      },
+      {
+        "title": "72 生成扩散模型漫谈（十七）：构建ODE的一般步骤（下）",
+        "page": 476,
+        "depth": 0
+      },
+      {
+        "title": "73 生成扩散模型漫谈（十八）：得分匹配 = 条件得分匹配",
+        "page": 481,
+        "depth": 0
+      },
+      {
+        "title": "74 生成扩散模型漫谈（十九）：作为扩散ODE的GAN",
+        "page": 484,
+        "depth": 0
+      },
+      {
+        "title": "75 生成扩散模型漫谈（二十）：从ReFlow到WGAN-GP",
+        "page": 488,
+        "depth": 0
+      },
+      {
+        "title": "76 生成扩散模型漫谈（二十一）：中值定理加速ODE采样",
+        "page": 491,
+        "depth": 0
+      },
+      {
+        "title": "77 生成扩散模型漫谈（二十二）：信噪比与大图生成（上）",
+        "page": 498,
+        "depth": 0
+      },
+      {
+        "title": "78 生成扩散模型漫谈（二十三）：信噪比与大图生成（下）",
+        "page": 503,
+        "depth": 0
+      },
+      {
+        "title": "79 生成扩散模型漫谈（二十四）：少走捷径，更快到达",
+        "page": 512,
+        "depth": 0
+      },
+      {
+        "title": "80 生成扩散模型漫谈（二十五）：基于恒等式的蒸馏（上）",
+        "page": 516,
+        "depth": 0
+      },
+      {
+        "title": "81 生成扩散模型漫谈（二十六）：基于恒等式的蒸馏（下）",
+        "page": 522,
+        "depth": 0
+      },
+      {
+        "title": "82 生成扩散模型漫谈（二十七）：将步长作为条件输入",
+        "page": 529,
+        "depth": 0
+      },
+      {
+        "title": "83 生成扩散模型漫谈（二十八）：分步理解一致性模型",
+        "page": 534,
+        "depth": 0
+      },
+      {
+        "title": "84 生成扩散模型漫谈（二十九）：用DDPM来离散编码",
+        "page": 539,
+        "depth": 0
+      },
+      {
+        "title": "85 生成扩散模型漫谈（三十）：从瞬时速度到平均速度",
+        "page": 545,
+        "depth": 0
+      },
+      {
+        "title": "86 生成扩散模型漫谈（三十一）：预测数据而非噪声",
+        "page": 554,
+        "depth": 0
+      },
+      {
+        "title": "87 从Hessian近似看自适应学习率优化器",
+        "page": 562,
+        "depth": 0
+      },
+      {
+        "title": "88 为什么Adam的Update RMS是0.2？",
+        "page": 566,
+        "depth": 0
+      },
+      {
+        "title": "89 Adam的epsilon如何影响学习率的Scaling Law？",
+        "page": 571,
+        "depth": 0
+      },
+      {
+        "title": "90 当Batch Size增大时，学习率该如何随之变化？",
+        "page": 576,
+        "depth": 0
+      },
+      {
+        "title": "91 重新思考学习率与Batch Size（一）：现状",
+        "page": 586,
+        "depth": 0
+      },
+      {
+        "title": "92 重新思考学习率与Batch Size（二）：平均场",
+        "page": 590,
+        "depth": 0
+      },
+      {
+        "title": "93 重新思考学习率与Batch Size（三）：Muon",
+        "page": 596,
+        "depth": 0
+      },
+      {
+        "title": "94 重新思考学习率与Batch Size（四）：EMA",
+        "page": 599,
+        "depth": 0
+      },
+      {
+        "title": "95 AdamW的Weight RMS的渐近估计（上）",
+        "page": 605,
+        "depth": 0
+      },
+      {
+        "title": "96 AdamW的Weight RMS的渐近估计（下）",
+        "page": 612,
+        "depth": 0
+      },
+      {
+        "title": "97 滑动平均视角下的权重衰减和学习率",
+        "page": 619,
+        "depth": 0
+      },
+      {
+        "title": "98 深度学习中的Lipschitz约束：泛化与生成模型",
+        "page": 626,
+        "depth": 0
+      },
+      {
+        "title": "99 从谱范数梯度到新式权重衰减的思考",
+        "page": 638,
+        "depth": 0
+      },
+      {
+        "title": "100 让炼丹更科学一些（一）：SGD的平均损失收敛",
+        "page": 643,
+        "depth": 0
+      },
+      {
+        "title": "101 让炼丹更科学一些（二）：将结论推广到无界域",
+        "page": 649,
+        "depth": 0
+      },
+      {
+        "title": "102 让炼丹更科学一些（三）：SGD的终点损失收敛",
+        "page": 654,
+        "depth": 0
+      },
+      {
+        "title": "103 让炼丹更科学一些（四）：新恒等式，新学习率",
+        "page": 658,
+        "depth": 0
+      },
+      {
+        "title": "104 让炼丹更科学一些（五）：基于梯度精调学习率",
+        "page": 663,
+        "depth": 0
+      },
+      {
+        "title": "105 让炼丹更科学一些（六）：自上而下的精妙构造",
+        "page": 670,
+        "depth": 0
+      },
+      {
+        "title": "106 让炼丹更科学一些（七）：步长调度与权重平均",
+        "page": 677,
+        "depth": 0
+      },
+      {
+        "title": "107 让炼丹更科学一些（八）：多阶段训练的学习率",
+        "page": 682,
+        "depth": 0
+      },
+      {
+        "title": "108 初探MuP：超参数的跨模型尺度迁移规律",
+        "page": 687,
+        "depth": 0
+      },
+      {
+        "title": "109 MuP之上：1. 好模型的三个特征",
+        "page": 696,
+        "depth": 0
+      },
+      {
+        "title": "110 MuP之上：2. 线性层与最速下降",
+        "page": 700,
+        "depth": 0
+      },
+      {
+        "title": "111 MuP之上：3. 特殊情况特殊处理",
+        "page": 705,
+        "depth": 0
+      },
+      {
+        "title": "112 MuP之上：4. 坚守参数的稳定性",
+        "page": 712,
+        "depth": 0
+      },
+      {
+        "title": "113 高阶MuP：更简明但更高明的谱条件缩放",
+        "page": 719,
+        "depth": 0
+      },
+      {
+        "title": "114 Muon优化器赏析：从向量到矩阵的本质跨越",
+        "page": 729,
+        "depth": 0
+      },
+      {
+        "title": "115 Muon续集：为什么我们选择尝试Muon？",
+        "page": 740,
+        "depth": 0
+      },
+      {
+        "title": "116 基于流式幂迭代的Muon实现：1. 初识",
+        "page": 748,
+        "depth": 0
+      },
+      {
+        "title": "117 基于流式幂迭代的Muon实现：2. 加速",
+        "page": 753,
+        "depth": 0
+      },
+      {
+        "title": "118 基于流式幂迭代的Muon实现：3. 雕琢",
+        "page": 758,
+        "depth": 0
+      },
+      {
+        "title": "119 基于流式幂迭代的Muon实现：4. 原理",
+        "page": 763,
+        "depth": 0
+      },
+      {
+        "title": "120 基于流式幂迭代的Muon实现：5. 延伸",
+        "page": 768,
+        "depth": 0
+      },
+      {
+        "title": "121 为什么我们偏爱各向同性？基于最速下降的理解",
+        "page": 772,
+        "depth": 0
+      },
+      {
+        "title": "122 流形上的最速下降：1. SGD + 超球面",
+        "page": 775,
+        "depth": 0
+      },
+      {
+        "title": "123 流形上的最速下降：2. Muon + 正交",
+        "page": 780,
+        "depth": 0
+      },
+      {
+        "title": "124 流形上的最速下降：3. Muon + Stiefel",
+        "page": 785,
+        "depth": 0
+      },
+      {
+        "title": "125 流形上的最速下降：4. Muon + 谱球面",
+        "page": 792,
+        "depth": 0
+      },
+      {
+        "title": "126 流形上的最速下降：5. 对偶梯度下降",
+        "page": 796,
+        "depth": 0
+      },
+      {
+        "title": "127 流形上的最速下降：6. Muon + 双旋转",
+        "page": 800,
+        "depth": 0
+      },
+      {
+        "title": "128 流形上的最速下降：7. Stiefel的解析解",
+        "page": 804,
+        "depth": 0
+      },
+      {
+        "title": "129 QK-Clip：让Muon在Scaleup之路上更进一步",
+        "page": 809,
+        "depth": 0
+      },
+      {
+        "title": "130 《Attention is All You Need》浅读（简介+代码）",
+        "page": 818,
+        "depth": 0
+      },
+      {
+        "title": "131 让研究人员绞尽脑汁的Transformer位置编码",
+        "page": 828,
+        "depth": 0
+      },
+      {
+        "title": "132 Transformer升级之路：1、Sinusoidal位置编码追根溯源",
+        "page": 836,
+        "depth": 0
+      },
+      {
+        "title": "133 Transformer升级之路：2、博采众长的旋转式位置编码",
+        "page": 843,
+        "depth": 0
+      },
+      {
+        "title": "134 Transformer升级之路：3、从Performer到线性Attention",
+        "page": 850,
+        "depth": 0
+      },
+      {
+        "title": "135 Transformer升级之路：4、二维位置的旋转式位置编码",
+        "page": 854,
+        "depth": 0
+      },
+      {
+        "title": "136 Transformer升级之路：5、作为无限维的线性Attention",
+        "page": 862,
+        "depth": 0
+      },
+      {
+        "title": "137 Transformer升级之路：6、旋转位置编码的完备性分析",
+        "page": 866,
+        "depth": 0
+      },
+      {
+        "title": "138 Transformer升级之路：7、长度外推性与局部注意力",
+        "page": 869,
+        "depth": 0
+      },
+      {
+        "title": "139 Transformer升级之路：8、长度外推性与位置鲁棒性",
+        "page": 876,
+        "depth": 0
+      },
+      {
+        "title": "140 Transformer升级之路：9、一种全局长度外推的新思路",
+        "page": 882,
+        "depth": 0
+      },
+      {
+        "title": "141 Transformer升级之路：10、RoPE是一种β进制编码",
+        "page": 887,
+        "depth": 0
+      },
+      {
+        "title": "142 Transformer升级之路：11、将β进制位置进行到底",
+        "page": 893,
+        "depth": 0
+      },
+      {
+        "title": "143 Transformer升级之路：12、无限外推的ReRoPE？",
+        "page": 898,
+        "depth": 0
+      },
+      {
+        "title": "144 Transformer升级之路：13、逆用Leaky ReRoPE",
+        "page": 905,
+        "depth": 0
+      },
+      {
+        "title": "145 Transformer升级之路：14、当HWFA遇见ReRoPE",
+        "page": 909,
+        "depth": 0
+      },
+      {
+        "title": "146 Transformer升级之路：15、Key归一化助力长度外推",
+        "page": 912,
+        "depth": 0
+      },
+      {
+        "title": "147 Transformer升级之路：16、“复盘”长度外推技术",
+        "page": 917,
+        "depth": 0
+      },
+      {
+        "title": "148 Transformer升级之路：17、多模态位置编码的简单思考",
+        "page": 932,
+        "depth": 0
+      },
+      {
+        "title": "149 Transformer升级之路：18、RoPE的底数选择原则",
+        "page": 939,
+        "depth": 0
+      },
+      {
+        "title": "150 Transformer升级之路：19、第二类旋转位置编码",
+        "page": 945,
+        "depth": 0
+      },
+      {
+        "title": "151 Transformer升级之路：20、MLA好在哪里?（上）",
+        "page": 949,
+        "depth": 0
+      },
+      {
+        "title": "152 Transformer升级之路：21、MLA好在哪里?（下）",
+        "page": 955,
+        "depth": 0
+      },
+      {
+        "title": "153 浅谈Transformer的初始化、参数化与标准化",
+        "page": 960,
+        "depth": 0
+      },
+      {
+        "title": "154 为什么Pre Norm的效果不如Post Norm？",
+        "page": 967,
+        "depth": 0
+      },
+      {
+        "title": "155 训练1000层的Transformer究竟有什么困难？",
+        "page": 970,
+        "depth": 0
+      },
+      {
+        "title": "156 通过梯度近似寻找Normalization的替代品",
+        "page": 975,
+        "depth": 0
+      },
+      {
+        "title": "157 我们可以无损放大一个Transformer模型吗（一）",
+        "page": 979,
+        "depth": 0
+      },
+      {
+        "title": "158 从梯度最大化看Attention的Scale操作",
+        "page": 986,
+        "depth": 0
+      },
+      {
+        "title": "159 熵不变性Softmax的一个快速推导",
+        "page": 991,
+        "depth": 0
+      },
+      {
+        "title": "160 让人惊叹的Johnson-Lindenstrauss引理：理论篇",
+        "page": 993,
+        "depth": 0
+      },
+      {
+        "title": "161 从JL引理看熵不变性Attention",
+        "page": 999,
+        "depth": 0
+      },
+      {
+        "title": "162 线性Attention的探索：Attention必须有个Softmax吗？",
+        "page": 1001,
+        "depth": 0
+      },
+      {
+        "title": "163 Performer：用随机投影将Attention的复杂度线性化",
+        "page": 1007,
+        "depth": 0
+      },
+      {
+        "title": "164 VQ一下Key，Transformer的复杂度就变成线性了",
+        "page": 1016,
+        "depth": 0
+      },
+      {
+        "title": "165 时空之章：将Attention视为平方复杂度的RNN",
+        "page": 1024,
+        "depth": 0
+      },
+      {
+        "title": "166 脑洞大开：非线性RNN居然也可以并行计算？",
+        "page": 1029,
+        "depth": 0
+      },
+      {
+        "title": "167 线性注意力简史：从模仿、创新到反哺",
+        "page": 1034,
+        "depth": 0
+      },
+      {
+        "title": "168 配置不同的学习率，LoRA还能再涨一点？",
+        "page": 1047,
+        "depth": 0
+      },
+      {
+        "title": "169 梯度视角下的LoRA：简介、分析、猜测及推广",
+        "page": 1051,
+        "depth": 0
+      },
+      {
+        "title": "170 对齐全量微调！这是我看过最精彩的LoRA改进（一）",
+        "page": 1055,
+        "depth": 0
+      },
+      {
+        "title": "171 对齐全量微调！这是我看过最精彩的LoRA改进（二）",
+        "page": 1060,
+        "depth": 0
+      },
+      {
+        "title": "172 语言模型输出端共享Embedding的重新探索",
+        "page": 1066,
+        "depth": 0
+      },
+      {
+        "title": "173 除了交叉熵，LM Loss还有什么选择？",
+        "page": 1071,
+        "depth": 0
+      },
+      {
+        "title": "174 LogSumExp和Softmax的泰勒展开",
+        "page": 1077,
+        "depth": 0
+      },
+      {
+        "title": "175 为什么现在的LLM都是Decoder-only的架构？",
+        "page": 1082,
+        "depth": 0
+      },
+      {
+        "title": "176 也来谈谈RNN的梯度消失/爆炸问题",
+        "page": 1088,
+        "depth": 0
+      },
+      {
+        "title": "177 貌离神合的RNN与ODE：花式RNN简介",
+        "page": 1094,
+        "depth": 0
+      },
+      {
+        "title": "178 重温SSM（一）：线性系统和HiPPO矩阵",
+        "page": 1103,
+        "depth": 0
+      },
+      {
+        "title": "179 重温SSM（二）：HiPPO的一些遗留问题",
+        "page": 1113,
+        "depth": 0
+      },
+      {
+        "title": "180 重温SSM（三）：HiPPO的高效计算（S4）",
+        "page": 1121,
+        "depth": 0
+      },
+      {
+        "title": "181 重温SSM（四）：有理生成函数的新视角",
+        "page": 1132,
+        "depth": 0
+      },
+      {
+        "title": "182 将Softmax Attention线性化为Gated DeltaNet",
+        "page": 1142,
+        "depth": 0
+      },
+      {
+        "title": "183 为什么DeltaNet要加L2 Normalize？",
+        "page": 1147,
+        "depth": 0
+      },
+      {
+        "title": "184 DeltaNet的核心逆矩阵的元素总是在[-1, 1]内",
+        "page": 1151,
+        "depth": 0
+      },
+      {
+        "title": "185 MoE环游记：1、从几何意义出发",
+        "page": 1155,
+        "depth": 0
+      },
+      {
+        "title": "186 MoE环游记：2、不患寡而患不均",
+        "page": 1159,
+        "depth": 0
+      },
+      {
+        "title": "187 MoE环游记：3、换个思路来分配",
+        "page": 1163,
+        "depth": 0
+      },
+      {
+        "title": "188 MoE环游记：4、难处应当多投入",
+        "page": 1168,
+        "depth": 0
+      },
+      {
+        "title": "189 MoE环游记：5、均匀分布的反思",
+        "page": 1172,
+        "depth": 0
+      },
+      {
+        "title": "190 MoE环游记：6、最优分配促均衡",
+        "page": 1176,
+        "depth": 0
+      },
+      {
+        "title": "191 MoE环游记：7、动态激活极简解",
+        "page": 1184,
+        "depth": 0
+      },
+      {
+        "title": "192 MoE环游记：8、强制序列级均衡",
+        "page": 1190,
+        "depth": 0
+      },
+      {
+        "title": "193 MoE环游记：9、门控归一化之争",
+        "page": 1197,
+        "depth": 0
+      },
+      {
+        "title": "194 深度学习的互信息：无监督提取特征",
+        "page": 1202,
+        "depth": 0
+      },
+      {
+        "title": "195 基于量子化假设推导模型的尺度定律（Scaling Law）",
+        "page": 1215,
+        "depth": 0
+      },
+      {
+        "title": "196 对比学习可以使用梯度累积吗？",
+        "page": 1218,
+        "depth": 0
+      },
+      {
+        "title": "197 输入梯度惩罚与参数梯度惩罚的一个不等式",
+        "page": 1221,
+        "depth": 0
+      },
+      {
+        "title": "术语索引",
+        "page": 1224,
+        "depth": 0
+      }
+    ],
+    "contentsFile": 0,
+    "contentsNote": "目录链接直达文章汇编 PDF 对应页。"
   }
 }

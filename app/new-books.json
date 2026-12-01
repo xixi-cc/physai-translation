@@ -558,5 +558,27 @@
         "size": "11.7 MB"
       }
     ]
+  },
+  {
+    "zh": "苏建林博客文章精选",
+    "en": "Selected Writings on the Mathematics of AI",
+    "field": "深度学习与生成模型",
+    "date": "2026-12-02",
+    "scope": "中文文章汇编 v2 · 197 篇 · 1,224 页",
+    "author": "苏剑林（科学空间）",
+    "year": "2026",
+    "cover": "/covers/su-jianlin-blog-selections.jpg",
+    "original": "https://spaces.ac.cn/",
+    "sourceLabel": "科学空间原博客",
+    "os": "科学空间",
+    "ts": "PDF",
+    "category": "AI",
+    "downloads": [
+      {
+        "label": "中文文章汇编",
+        "url": "/pdfs/su-jianlin-blog-selections.pdf",
+        "size": "40.9 MB"
+      }
+    ]
   }
 ]
