@@ -580,5 +580,27 @@
         "size": "40.9 MB"
       }
     ]
+  },
+  {
+    "zh": "群论：在凝聚态物理中的应用",
+    "en": "Group Theory: Application to the Physics of Condensed Matter",
+    "field": "群论与凝聚态物理",
+    "date": "2026-12-02",
+    "scope": "Springer 2008 年第一版 · 中文全译（18 章及附录 A–F）",
+    "author": "Mildred S. Dresselhaus、Gene Dresselhaus、Ado Jorio",
+    "year": "2008",
+    "cover": "/covers/group-theory-condensed-matter.jpg",
+    "original": "https://link.springer.com/book/10.1007/978-3-540-32899-5",
+    "sourceLabel": "Springer 原著",
+    "os": "Springer",
+    "ts": "PDF",
+    "category": "物理",
+    "downloads": [
+      {
+        "label": "中文译本",
+        "url": "/pdfs/group-theory-condensed-matter-zh.pdf",
+        "size": "14.7 MB"
+      }
+    ]
   }
 ]
