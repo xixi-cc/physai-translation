@@ -38656,5 +38656,1911 @@
     ],
     "contentsFile": 0,
     "contentsNote": "目录链接直达中文译本的对应位置。"
+  },
+  "mathematical-foundations-of-geometric-deep-learning": {
+    "summary": "这份讲义从集合、群和向量空间出发，依次介绍赋范空间、向量微积分和流形、Lie 群与 Lie 代数、表示论及图论，为理解几何深度学习中的对称性、等变性与图结构提供数学准备。原著采用 CC BY 4.0，这里发布中文译本。",
+    "contents": [
+      {
+        "title": "导言",
+        "depth": 0,
+        "page": 2
+      },
+      {
+        "title": "什么是几何深度学习？",
+        "depth": 1,
+        "page": 2
+      },
+      {
+        "title": "1 代数结构与数之前的数学",
+        "depth": 0,
+        "page": 6
+      },
+      {
+        "title": "1.1 集合、映射与函数",
+        "depth": 1,
+        "page": 6
+      },
+      {
+        "title": "1.2 群",
+        "depth": 1,
+        "page": 13
+      },
+      {
+        "title": "1.3 向量空间",
+        "depth": 1,
+        "page": 20
+      },
+      {
+        "title": "2 几何与分析结构",
+        "depth": 0,
+        "page": 23
+      },
+      {
+        "title": "2.1 范数与赋范向量空间",
+        "depth": 1,
+        "page": 23
+      },
+      {
+        "title": "2.2 由范数诱导的度量与度量空间",
+        "depth": 1,
+        "page": 24
+      },
+      {
+        "title": "2.3 内积与内积空间",
+        "depth": 1,
+        "page": 26
+      },
+      {
+        "title": "3 向量微积分",
+        "depth": 0,
+        "page": 30
+      },
+      {
+        "title": "3.1 （Lipschitz）连续性、可微性与光滑性",
+        "depth": 1,
+        "page": 30
+      },
+      {
+        "title": "3.2 标量场、向量场与信号",
+        "depth": 1,
+        "page": 31
+      },
+      {
+        "title": "3.3 导数与梯度",
+        "depth": 1,
+        "page": 32
+      },
+      {
+        "title": "3.4 积分",
+        "depth": 1,
+        "page": 34
+      },
+      {
+        "title": "3.5 散度",
+        "depth": 1,
+        "page": 35
+      },
+      {
+        "title": "3.6 Laplace 算子",
+        "depth": 1,
+        "page": 37
+      },
+      {
+        "title": "3.7 深度学习中的梯度下降优化",
+        "depth": 1,
+        "page": 38
+      },
+      {
+        "title": "4 拓扑基础与微分几何",
+        "depth": 0,
+        "page": 41
+      },
+      {
+        "title": "4.1 拓扑学简介",
+        "depth": 1,
+        "page": 41
+      },
+      {
+        "title": "4.2 拓扑等价",
+        "depth": 1,
+        "page": 44
+      },
+      {
+        "title": "4.3 流形与微分几何",
+        "depth": 1,
+        "page": 46
+      },
+      {
+        "title": "4.4 流形假设",
+        "depth": 1,
+        "page": 56
+      },
+      {
+        "title": "5 泛函分析",
+        "depth": 0,
+        "page": 58
+      },
+      {
+        "title": "5.1 Cauchy 序列与 Banach 空间",
+        "depth": 1,
+        "page": 58
+      },
+      {
+        "title": "5.2 Hilbert 空间",
+        "depth": 1,
+        "page": 59
+      },
+      {
+        "title": "5.3 算子与泛函",
+        "depth": 1,
+        "page": 61
+      },
+      {
+        "title": "6 谱理论",
+        "depth": 0,
+        "page": 63
+      },
+      {
+        "title": "6.1 本征函数与本征值",
+        "depth": 1,
+        "page": 63
+      },
+      {
+        "title": "6.2 Fourier 分析",
+        "depth": 1,
+        "page": 70
+      },
+      {
+        "title": "7 图论",
+        "depth": 0,
+        "page": 75
+      },
+      {
+        "title": "7.1 图的预备知识与记号",
+        "depth": 1,
+        "page": 75
+      },
+      {
+        "title": "7.2 群论与图",
+        "depth": 1,
+        "page": 84
+      },
+      {
+        "title": "7.3 图上的向量场",
+        "depth": 1,
+        "page": 86
+      },
+      {
+        "title": "参考文献",
+        "depth": 0,
+        "page": 91
+      },
+      {
+        "title": "术语索引",
+        "depth": 0,
+        "page": 92
+      }
+    ],
+    "contentsFile": 0,
+    "contentsNote": "目录链接直达中文译本的对应位置。"
+  },
+  "physical-nature-of-information": {
+    "summary": "本书从热力学、统计物理和不可逆性的出现讲起，讨论获取、传递、处理和擦除信息的物理过程，延伸到量子测量、纠缠和量子通信。译本覆盖前言和八章，含附录与参考文献。",
+    "contents": [
+      {
+        "title": "前言",
+        "depth": 0,
+        "page": 5
+      },
+      {
+        "title": "热力学与统计物理",
+        "depth": 0,
+        "page": 7
+      },
+      {
+        "title": "热力学基础",
+        "depth": 1,
+        "page": 7
+      },
+      {
+        "title": "热力学势",
+        "depth": 1,
+        "page": 12
+      },
+      {
+        "title": "微正则分布",
+        "depth": 1,
+        "page": 14
+      },
+      {
+        "title": "正则分布与涨落",
+        "depth": 1,
+        "page": 16
+      },
+      {
+        "title": "相空间中的演化",
+        "depth": 1,
+        "page": 18
+      },
+      {
+        "title": "不可逆性的出现",
+        "depth": 0,
+        "page": 21
+      },
+      {
+        "title": "动力学方程与 H 定理",
+        "depth": 1,
+        "page": 21
+      },
+      {
+        "title": "相空间混合与熵增",
+        "depth": 1,
+        "page": 24
+      },
+      {
+        "title": "面包师映射",
+        "depth": 1,
+        "page": 29
+      },
+      {
+        "title": "熵减与非平衡分形测度",
+        "depth": 1,
+        "page": 30
+      },
+      {
+        "title": "信息物理学",
+        "depth": 0,
+        "page": 34
+      },
+      {
+        "title": "作为选择的信息",
+        "depth": 1,
+        "page": 34
+      },
+      {
+        "title": "通信理论",
+        "depth": 1,
+        "page": 38
+      },
+      {
+        "title": "信号中的相关性",
+        "depth": 1,
+        "page": 40
+      },
+      {
+        "title": "作为通用工具的互信息",
+        "depth": 1,
+        "page": 42
+      },
+      {
+        "title": "信道容量",
+        "depth": 1,
+        "page": 44
+      },
+      {
+        "title": "假设检验与贝叶斯公式",
+        "depth": 1,
+        "page": 47
+      },
+      {
+        "title": "相对熵",
+        "depth": 1,
+        "page": 49
+      },
+      {
+        "title": "信息论的应用",
+        "depth": 0,
+        "page": 54
+      },
+      {
+        "title": "全部真相，只说真相",
+        "depth": 1,
+        "page": 54
+      },
+      {
+        "title": "驱逐麦克斯韦妖",
+        "depth": 1,
+        "page": 56
+      },
+      {
+        "title": "重整化群与遗忘的艺术",
+        "depth": 1,
+        "page": 59
+      },
+      {
+        "title": "信息即生命",
+        "depth": 1,
+        "page": 64
+      },
+      {
+        "title": "心智理论",
+        "depth": 1,
+        "page": 67
+      },
+      {
+        "title": "率失真与信息瓶颈",
+        "depth": 1,
+        "page": 69
+      },
+      {
+        "title": "信息就是金钱",
+        "depth": 1,
+        "page": 71
+      },
+      {
+        "title": "随机过程",
+        "depth": 0,
+        "page": 76
+      },
+      {
+        "title": "随机游走与扩散",
+        "depth": 1,
+        "page": 76
+      },
+      {
+        "title": "布朗运动",
+        "depth": 1,
+        "page": 77
+      },
+      {
+        "title": "广义涨落–耗散关系",
+        "depth": 1,
+        "page": 80
+      },
+      {
+        "title": "随机浏览网页与 Google 的 PageRank",
+        "depth": 1,
+        "page": 84
+      },
+      {
+        "title": "量子信息",
+        "depth": 0,
+        "page": 87
+      },
+      {
+        "title": "量子力学与量子信息",
+        "depth": 1,
+        "page": 87
+      },
+      {
+        "title": "量子统计与纠缠熵",
+        "depth": 1,
+        "page": 89
+      },
+      {
+        "title": "量子通信",
+        "depth": 1,
+        "page": 94
+      },
+      {
+        "title": "条件熵与隐形传态",
+        "depth": 1,
+        "page": 96
+      },
+      {
+        "title": "黑洞是通往我们世界之外的一条路",
+        "depth": 1,
+        "page": 98
+      },
+      {
+        "title": "结论",
+        "depth": 0,
+        "page": 100
+      },
+      {
+        "title": "要点回顾",
+        "depth": 1,
+        "page": 100
+      },
+      {
+        "title": "尾声",
+        "depth": 1,
+        "page": 103
+      },
+      {
+        "title": "附录",
+        "depth": 0,
+        "page": 105
+      },
+      {
+        "title": "中心极限定理与大偏差",
+        "depth": 1,
+        "page": 105
+      },
+      {
+        "title": "连续分布",
+        "depth": 1,
+        "page": 107
+      },
+      {
+        "title": "关于 Zipf 定律",
+        "depth": 1,
+        "page": 107
+      },
+      {
+        "title": "Landauer 下限的实验",
+        "depth": 1,
+        "page": 108
+      },
+      {
+        "title": "无监督学习与信息最大化原理",
+        "depth": 1,
+        "page": 109
+      },
+      {
+        "title": "量子力学与统计物理的类比",
+        "depth": 1,
+        "page": 111
+      },
+      {
+        "title": "量子热化",
+        "depth": 1,
+        "page": 113
+      }
+    ],
+    "contentsFile": 0,
+    "contentsNote": "目录链接直达中文译本的对应位置。"
+  },
+  "information-theory-from-coding-to-learning": {
+    "summary": "本书以熵、散度、互信息等信息度量为起点，依次讨论无损压缩、假设检验与大偏差、信道编码、率失真理论与度量熵，以及统计估计中的信息论方法。译本包含 33 章、214 道习题、477 条参考文献和中文索引。",
+    "contents": [
+      {
+        "title": "书前说明",
+        "depth": 0,
+        "page": 2
+      },
+      {
+        "title": "序言",
+        "depth": 0,
+        "page": 14
+      },
+      {
+        "title": "导言",
+        "depth": 0,
+        "page": 16
+      },
+      {
+        "title": "什么是信息？",
+        "depth": 1,
+        "page": 16
+      },
+      {
+        "title": "什么是信息论？",
+        "depth": 1,
+        "page": 17
+      },
+      {
+        "title": "为什么再写一本信息论教材？",
+        "depth": 1,
+        "page": 18
+      },
+      {
+        "title": "给统计学读者的话",
+        "depth": 1,
+        "page": 19
+      },
+      {
+        "title": "如何使用本教材",
+        "depth": 1,
+        "page": 20
+      },
+      {
+        "title": "常用记号",
+        "depth": 0,
+        "page": 21
+      },
+      {
+        "title": "第I篇 信息度量",
+        "depth": 0,
+        "page": 25
+      },
+      {
+        "title": "熵",
+        "depth": 1,
+        "page": 27
+      },
+      {
+        "title": "熵与条件熵",
+        "depth": 2,
+        "page": 27
+      },
+      {
+        "title": "公理化刻画",
+        "depth": 2,
+        "page": 32
+      },
+      {
+        "title": "熵的历史",
+        "depth": 2,
+        "page": 33
+      },
+      {
+        "title": "次模性（*）",
+        "depth": 2,
+        "page": 34
+      },
+      {
+        "title": "Han 不等式与 Shearer 引理（*）",
+        "depth": 2,
+        "page": 35
+      },
+      {
+        "title": "散度",
+        "depth": 1,
+        "page": 38
+      },
+      {
+        "title": "散度与 Radon–Nikodym 导数",
+        "depth": 2,
+        "page": 38
+      },
+      {
+        "title": "散度的基本不等式与等价表示",
+        "depth": 2,
+        "page": 41
+      },
+      {
+        "title": "微分熵",
+        "depth": 2,
+        "page": 44
+      },
+      {
+        "title": "Markov 核",
+        "depth": 2,
+        "page": 46
+      },
+      {
+        "title": "条件散度、链式法则与数据处理不等式",
+        "depth": 2,
+        "page": 48
+      },
+      {
+        "title": "散度的局部行为与 Fisher 信息（*）",
+        "depth": 2,
+        "page": 52
+      },
+      {
+        "title": "混合分布的散度局部行为（*）",
+        "depth": 3,
+        "page": 52
+      },
+      {
+        "title": "参数化分布族（*）",
+        "depth": 3,
+        "page": 55
+      },
+      {
+        "title": "互信息",
+        "depth": 1,
+        "page": 57
+      },
+      {
+        "title": "互信息",
+        "depth": 2,
+        "page": 57
+      },
+      {
+        "title": "以熵之差表示互信息",
+        "depth": 2,
+        "page": 60
+      },
+      {
+        "title": "互信息的计算实例",
+        "depth": 2,
+        "page": 62
+      },
+      {
+        "title": "条件互信息与条件独立",
+        "depth": 2,
+        "page": 65
+      },
+      {
+        "title": "充分统计量与数据处理",
+        "depth": 2,
+        "page": 68
+      },
+      {
+        "title": "错误概率与 Fano 不等式",
+        "depth": 2,
+        "page": 70
+      },
+      {
+        "title": "Gaussian 噪声下的估计误差（I-MMSE，*）",
+        "depth": 2,
+        "page": 72
+      },
+      {
+        "title": "熵功率不等式（*）",
+        "depth": 2,
+        "page": 77
+      },
+      {
+        "title": "信息度量的变分刻画与连续性",
+        "depth": 1,
+        "page": 79
+      },
+      {
+        "title": "互信息的几何解释",
+        "depth": 2,
+        "page": 80
+      },
+      {
+        "title": "散度的变分刻画：Gelfand–Yaglom–Perez",
+        "depth": 2,
+        "page": 82
+      },
+      {
+        "title": "散度的变分刻画：Donsker–Varadhan",
+        "depth": 2,
+        "page": 84
+      },
+      {
+        "title": "Gibbs 变分原理",
+        "depth": 2,
+        "page": 86
+      },
+      {
+        "title": "散度的连续性",
+        "depth": 2,
+        "page": 89
+      },
+      {
+        "title": "关于 σ 代数单调极限的连续性（*）",
+        "depth": 2,
+        "page": 90
+      },
+      {
+        "title": "互信息的变分刻画与连续性",
+        "depth": 2,
+        "page": 92
+      },
+      {
+        "title": "PAC-Bayes（*）",
+        "depth": 2,
+        "page": 94
+      },
+      {
+        "title": "一致收敛",
+        "depth": 3,
+        "page": 95
+      },
+      {
+        "title": "统计学习理论中的泛化界",
+        "depth": 3,
+        "page": 97
+      },
+      {
+        "title": "互信息的极值化：容量鞍点",
+        "depth": 1,
+        "page": 101
+      },
+      {
+        "title": "信息度量的凸性",
+        "depth": 2,
+        "page": 101
+      },
+      {
+        "title": "互信息的鞍点",
+        "depth": 2,
+        "page": 103
+      },
+      {
+        "title": "容量是信息半径",
+        "depth": 2,
+        "page": 105
+      },
+      {
+        "title": "容量实现输出分布的存在性（一般信道，*）",
+        "depth": 2,
+        "page": 106
+      },
+      {
+        "title": "Gaussian 鞍点",
+        "depth": 2,
+        "page": 109
+      },
+      {
+        "title": "迭代算法：Blahut–Arimoto、期望最大化与 Sinkhorn",
+        "depth": 2,
+        "page": 111
+      },
+      {
+        "title": "张量化与信息率",
+        "depth": 1,
+        "page": 115
+      },
+      {
+        "title": "互信息的张量化（单字母化）",
+        "depth": 2,
+        "page": 115
+      },
+      {
+        "title": "由正交对称性推导 Gaussian 容量（*）",
+        "depth": 2,
+        "page": 116
+      },
+      {
+        "title": "熵率",
+        "depth": 2,
+        "page": 118
+      },
+      {
+        "title": "熵与符号错误率（误码率）",
+        "depth": 2,
+        "page": 121
+      },
+      {
+        "title": "互信息率",
+        "depth": 2,
+        "page": 122
+      },
+      {
+        "title": "f 散度",
+        "depth": 1,
+        "page": 123
+      },
+      {
+        "title": "f 散度的定义和基本性质",
+        "depth": 2,
+        "page": 123
+      },
+      {
+        "title": "数据处理不等式与有限划分逼近",
+        "depth": 2,
+        "page": 126
+      },
+      {
+        "title": "假设检验中的全变差和 Hellinger 距离",
+        "depth": 2,
+        "page": 129
+      },
+      {
+        "title": "f 散度之间的不等式与联合值域",
+        "depth": 2,
+        "page": 133
+      },
+      {
+        "title": "联合值域的计算例子",
+        "depth": 2,
+        "page": 137
+      },
+      {
+        "title": "Hellinger 距离与全变差",
+        "depth": 3,
+        "page": 137
+      },
+      {
+        "title": "KL 散度与全变差",
+        "depth": 3,
+        "page": 137
+      },
+      {
+        "title": "χ² 散度与全变差",
+        "depth": 3,
+        "page": 138
+      },
+      {
+        "title": "若干散度之间的不等式",
+        "depth": 2,
+        "page": 138
+      },
+      {
+        "title": "Gaussian 分布之间的散度",
+        "depth": 2,
+        "page": 139
+      },
+      {
+        "title": "基于 f 散度的互信息",
+        "depth": 2,
+        "page": 140
+      },
+      {
+        "title": "经验分布与 χ² 信息",
+        "depth": 2,
+        "page": 142
+      },
+      {
+        "title": "多数 f 散度局部类似于 χ² 散度",
+        "depth": 2,
+        "page": 144
+      },
+      {
+        "title": "参数族中的 f 散度与 Fisher 信息",
+        "depth": 2,
+        "page": 145
+      },
+      {
+        "title": "Rényi 散度与张量化",
+        "depth": 2,
+        "page": 149
+      },
+      {
+        "title": "f 散度的变分表示",
+        "depth": 2,
+        "page": 151
+      },
+      {
+        "title": "技术证明：凸性、局部展开和变分表示",
+        "depth": 2,
+        "page": 155
+      },
+      {
+        "title": "组合学和几何中的熵方法",
+        "depth": 1,
+        "page": 161
+      },
+      {
+        "title": "给定平均重量的二进制向量",
+        "depth": 2,
+        "page": 161
+      },
+      {
+        "title": "Shearer 引理与子图计数",
+        "depth": 2,
+        "page": 162
+      },
+      {
+        "title": "Brégman 定理",
+        "depth": 2,
+        "page": 164
+      },
+      {
+        "title": "Euclidean 几何中的 Bollobás–Thomason 与 Loomis–Whitney 定理",
+        "depth": 2,
+        "page": 166
+      },
+      {
+        "title": "随机数生成器",
+        "depth": 1,
+        "page": 168
+      },
+      {
+        "title": "问题设定",
+        "depth": 2,
+        "page": 168
+      },
+      {
+        "title": "反定理",
+        "depth": 2,
+        "page": 169
+      },
+      {
+        "title": "Elias 基于数据压缩的构造",
+        "depth": 2,
+        "page": 169
+      },
+      {
+        "title": "Peres 对 von Neumann 方案的迭代",
+        "depth": 2,
+        "page": 171
+      },
+      {
+        "title": "Bernoulli 工厂",
+        "depth": 2,
+        "page": 173
+      },
+      {
+        "title": "第一篇习题",
+        "depth": 1,
+        "page": 175
+      },
+      {
+        "title": "第II篇 无损数据压缩",
+        "depth": 0,
+        "page": 195
+      },
+      {
+        "title": "变长压缩",
+        "depth": 1,
+        "page": 197
+      },
+      {
+        "title": "变长无损压缩",
+        "depth": 2,
+        "page": 197
+      },
+      {
+        "title": "Mandelbrot 关于 Zipf 幂律普适性的论证",
+        "depth": 2,
+        "page": 202
+      },
+      {
+        "title": "唯一可译码、前缀码与 Huffman 码",
+        "depth": 2,
+        "page": 204
+      },
+      {
+        "title": "定长压缩与 Slepian–Wolf 定理",
+        "depth": 1,
+        "page": 209
+      },
+      {
+        "title": "信源编码定理",
+        "depth": 2,
+        "page": 209
+      },
+      {
+        "title": "渐近等分性质（AEP）",
+        "depth": 2,
+        "page": 213
+      },
+      {
+        "title": "线性压缩（哈希）",
+        "depth": 2,
+        "page": 214
+      },
+      {
+        "title": "压缩器和解压缩器都有旁信息时的压缩",
+        "depth": 2,
+        "page": 216
+      },
+      {
+        "title": "Slepian–Wolf 编码：只有解压缩器有旁信息",
+        "depth": 2,
+        "page": 217
+      },
+      {
+        "title": "Slepian–Wolf 编码：压缩多个信源",
+        "depth": 2,
+        "page": 219
+      },
+      {
+        "title": "带辅助端的信源编码（Ahlswede–Körner–Wyner）",
+        "depth": 2,
+        "page": 221
+      },
+      {
+        "title": "遍历过程的熵",
+        "depth": 1,
+        "page": 224
+      },
+      {
+        "title": "遍历论初步",
+        "depth": 2,
+        "page": 224
+      },
+      {
+        "title": "Shannon–McMillan 定理、熵率与渐近等分性质",
+        "depth": 2,
+        "page": 227
+      },
+      {
+        "title": "Shannon–McMillan–Breiman 定理的证明",
+        "depth": 2,
+        "page": 228
+      },
+      {
+        "title": "Birkhoff–Khintchine 定理的证明",
+        "depth": 2,
+        "page": 230
+      },
+      {
+        "title": "Sinai 生成元定理",
+        "depth": 2,
+        "page": 232
+      },
+      {
+        "title": "通用压缩",
+        "depth": 1,
+        "page": 236
+      },
+      {
+        "title": "算术编码",
+        "depth": 2,
+        "page": 237
+      },
+      {
+        "title": "Fitingof 的组合构造",
+        "depth": 2,
+        "page": 238
+      },
+      {
+        "title": "一类信源的最优压缩器与冗余",
+        "depth": 2,
+        "page": 238
+      },
+      {
+        "title": "* 渐近极大极小解：Jeffreys 先验",
+        "depth": 2,
+        "page": 240
+      },
+      {
+        "title": "顺序概率赋值：Krichevsky–Trofimov",
+        "depth": 2,
+        "page": 243
+      },
+      {
+        "title": "在线预测与密度估计",
+        "depth": 2,
+        "page": 244
+      },
+      {
+        "title": "单序列与最坏情况遗憾",
+        "depth": 2,
+        "page": 247
+      },
+      {
+        "title": "Lempel–Ziv 压缩器",
+        "depth": 2,
+        "page": 249
+      },
+      {
+        "title": "第二篇习题",
+        "depth": 1,
+        "page": 252
+      },
+      {
+        "title": "第III篇 假设检验与大偏差",
+        "depth": 0,
+        "page": 260
+      },
+      {
+        "title": "Neyman–Pearson 引理",
+        "depth": 1,
+        "page": 262
+      },
+      {
+        "title": "Neyman–Pearson 表述",
+        "depth": 2,
+        "page": 262
+      },
+      {
+        "title": "似然比检验",
+        "depth": 2,
+        "page": 265
+      },
+      {
+        "title": "关于 R(P,Q) 的逆界",
+        "depth": 2,
+        "page": 267
+      },
+      {
+        "title": "关于 R(P,Q) 的可达界",
+        "depth": 2,
+        "page": 268
+      },
+      {
+        "title": "渐近性质：Stein 情形",
+        "depth": 2,
+        "page": 271
+      },
+      {
+        "title": "Chernoff 情形预览",
+        "depth": 2,
+        "page": 273
+      },
+      {
+        "title": "信息投影与大偏差",
+        "depth": 1,
+        "page": 275
+      },
+      {
+        "title": "大偏差理论基础",
+        "depth": 2,
+        "page": 275
+      },
+      {
+        "title": "对数 MGF 与速率函数",
+        "depth": 3,
+        "page": 276
+      },
+      {
+        "title": "倾斜分布",
+        "depth": 3,
+        "page": 280
+      },
+      {
+        "title": "大偏差指数与 KL 散度",
+        "depth": 2,
+        "page": 282
+      },
+      {
+        "title": "信息投影",
+        "depth": 2,
+        "page": 286
+      },
+      {
+        "title": "I-投影与 KL 测地线",
+        "depth": 2,
+        "page": 289
+      },
+      {
+        "title": "Sanov 定理",
+        "depth": 2,
+        "page": 290
+      },
+      {
+        "title": "I-投影与多个约束*",
+        "depth": 2,
+        "page": 290
+      },
+      {
+        "title": "假设检验：错误指数",
+        "depth": 1,
+        "page": 295
+      },
+      {
+        "title": "(E0,E1) 的权衡",
+        "depth": 2,
+        "page": 295
+      },
+      {
+        "title": "定理 16.1 的等价形式",
+        "depth": 2,
+        "page": 298
+      },
+      {
+        "title": "序贯假设检验",
+        "depth": 2,
+        "page": 299
+      },
+      {
+        "title": "复合假设检验、稳健检验及拟合优度检验",
+        "depth": 2,
+        "page": 304
+      },
+      {
+        "title": "有通信约束的假设检验",
+        "depth": 2,
+        "page": 305
+      },
+      {
+        "title": "第三篇习题",
+        "depth": 1,
+        "page": 308
+      },
+      {
+        "title": "第IV篇 信道编码",
+        "depth": 0,
+        "page": 318
+      },
+      {
+        "title": "纠错码",
+        "depth": 1,
+        "page": 320
+      },
+      {
+        "title": "码与错误概率",
+        "depth": 2,
+        "page": 320
+      },
+      {
+        "title": "二元对称信道的编码",
+        "depth": 2,
+        "page": 322
+      },
+      {
+        "title": "最优译码器",
+        "depth": 2,
+        "page": 324
+      },
+      {
+        "title": "弱逆界",
+        "depth": 2,
+        "page": 324
+      },
+      {
+        "title": "随机编码与极大编码",
+        "depth": 1,
+        "page": 326
+      },
+      {
+        "title": "信息密度",
+        "depth": 2,
+        "page": 326
+      },
+      {
+        "title": "Shannon 随机编码界",
+        "depth": 2,
+        "page": 329
+      },
+      {
+        "title": "依赖性检验（DT）界",
+        "depth": 2,
+        "page": 330
+      },
+      {
+        "title": "Feinstein 极大编码界",
+        "depth": 2,
+        "page": 332
+      },
+      {
+        "title": "RCU 界和 Gallager 界",
+        "depth": 2,
+        "page": 333
+      },
+      {
+        "title": "线性码",
+        "depth": 2,
+        "page": 335
+      },
+      {
+        "title": "为什么随机编码和极大编码行之有效？",
+        "depth": 2,
+        "page": 339
+      },
+      {
+        "title": "信道容量",
+        "depth": 1,
+        "page": 342
+      },
+      {
+        "title": "信道与信道容量",
+        "depth": 2,
+        "page": 342
+      },
+      {
+        "title": "Shannon 有噪信道编码定理",
+        "depth": 2,
+        "page": 346
+      },
+      {
+        "title": "容量计算示例",
+        "depth": 2,
+        "page": 349
+      },
+      {
+        "title": "对称信道",
+        "depth": 2,
+        "page": 351
+      },
+      {
+        "title": "信息稳定性",
+        "depth": 2,
+        "page": 354
+      },
+      {
+        "title": "在比特错误率下的容量",
+        "depth": 2,
+        "page": 358
+      },
+      {
+        "title": "联合信源信道编码",
+        "depth": 2,
+        "page": 359
+      },
+      {
+        "title": "有输入约束的信道与 Gaussian 信道",
+        "depth": 1,
+        "page": 362
+      },
+      {
+        "title": "有输入约束的信道编码",
+        "depth": 2,
+        "page": 362
+      },
+      {
+        "title": "可分代价约束下的信道容量",
+        "depth": 2,
+        "page": 365
+      },
+      {
+        "title": "平稳 AWGN 信道",
+        "depth": 2,
+        "page": 366
+      },
+      {
+        "title": "并行 AWGN 信道",
+        "depth": 2,
+        "page": 369
+      },
+      {
+        "title": "非平稳 AWGN",
+        "depth": 2,
+        "page": 370
+      },
+      {
+        "title": "加性有色 Gaussian 噪声信道",
+        "depth": 2,
+        "page": 371
+      },
+      {
+        "title": "有符号间干扰的 AWGN 信道",
+        "depth": 2,
+        "page": 373
+      },
+      {
+        "title": "有幅度约束的 Gaussian 信道",
+        "depth": 2,
+        "page": 373
+      },
+      {
+        "title": "有衰落的 Gaussian 信道",
+        "depth": 2,
+        "page": 374
+      },
+      {
+        "title": "单位代价容量",
+        "depth": 1,
+        "page": 376
+      },
+      {
+        "title": "每比特能量",
+        "depth": 2,
+        "page": 376
+      },
+      {
+        "title": "单位代价容量",
+        "depth": 2,
+        "page": 379
+      },
+      {
+        "title": "衰落信道的每比特能量",
+        "depth": 2,
+        "page": 380
+      },
+      {
+        "title": "连续时间 AWGN 信道的容量",
+        "depth": 2,
+        "page": 381
+      },
+      {
+        "title": "连续时间带限 AWGN 信道的容量*",
+        "depth": 2,
+        "page": 383
+      },
+      {
+        "title": "强逆定理、信道色散、误差指数与有限码长",
+        "depth": 1,
+        "page": 385
+      },
+      {
+        "title": "强逆定理",
+        "depth": 2,
+        "page": 385
+      },
+      {
+        "title": "不满足强逆定理的平稳无记忆信道",
+        "depth": 2,
+        "page": 389
+      },
+      {
+        "title": "元逆定理",
+        "depth": 2,
+        "page": 391
+      },
+      {
+        "title": "误差指数",
+        "depth": 2,
+        "page": 393
+      },
+      {
+        "title": "信道色散",
+        "depth": 2,
+        "page": 395
+      },
+      {
+        "title": "有限块长界与正态近似",
+        "depth": 2,
+        "page": 398
+      },
+      {
+        "title": "归一化速率",
+        "depth": 2,
+        "page": 400
+      },
+      {
+        "title": "带反馈的信道编码",
+        "depth": 1,
+        "page": 403
+      },
+      {
+        "title": "反馈不增加平稳无记忆信道的容量",
+        "depth": 2,
+        "page": 403
+      },
+      {
+        "title": "Massey 有向信息",
+        "depth": 2,
+        "page": 407
+      },
+      {
+        "title": "反馈何时真正有用？",
+        "depth": 2,
+        "page": 410
+      },
+      {
+        "title": "错误概率很小（例如为零）的码",
+        "depth": 3,
+        "page": 410
+      },
+      {
+        "title": "变长码",
+        "depth": 3,
+        "page": 414
+      },
+      {
+        "title": "变功率码",
+        "depth": 3,
+        "page": 416
+      },
+      {
+        "title": "第四篇习题",
+        "depth": 1,
+        "page": 419
+      },
+      {
+        "title": "第V篇 率失真理论与度量熵",
+        "depth": 0,
+        "page": 430
+      },
+      {
+        "title": "率失真理论",
+        "depth": 1,
+        "page": 432
+      },
+      {
+        "title": "标量和矢量量化",
+        "depth": 2,
+        "page": 432
+      },
+      {
+        "title": "标量均匀量化",
+        "depth": 3,
+        "page": 432
+      },
+      {
+        "title": "标量非均匀量化",
+        "depth": 3,
+        "page": 433
+      },
+      {
+        "title": "最优量化器",
+        "depth": 3,
+        "page": 434
+      },
+      {
+        "title": "精细量化",
+        "depth": 3,
+        "page": 435
+      },
+      {
+        "title": "精细量化和可变码率",
+        "depth": 3,
+        "page": 436
+      },
+      {
+        "title": "信息论表述",
+        "depth": 2,
+        "page": 437
+      },
+      {
+        "title": "反定理界",
+        "depth": 2,
+        "page": 439
+      },
+      {
+        "title": "从超额失真转到平均失真*",
+        "depth": 2,
+        "page": 441
+      },
+      {
+        "title": "率失真：可达性界",
+        "depth": 1,
+        "page": 442
+      },
+      {
+        "title": "Shannon 率失真定理",
+        "depth": 2,
+        "page": 442
+      },
+      {
+        "title": "直观理解",
+        "depth": 3,
+        "page": 443
+      },
+      {
+        "title": "定理 25.1 的证明",
+        "depth": 3,
+        "page": 445
+      },
+      {
+        "title": "覆盖引理与联合典型性",
+        "depth": 2,
+        "page": 449
+      },
+      {
+        "title": "Wyner 公共信息",
+        "depth": 2,
+        "page": 453
+      },
+      {
+        "title": "输出统计量的逼近与软覆盖引理",
+        "depth": 2,
+        "page": 454
+      },
+      {
+        "title": "率失真函数的计算与有损信源–信道分离",
+        "depth": 1,
+        "page": 457
+      },
+      {
+        "title": "R(D) 的计算",
+        "depth": 2,
+        "page": 457
+      },
+      {
+        "title": "Bernoulli 信源",
+        "depth": 3,
+        "page": 457
+      },
+      {
+        "title": "Gaussian 信源",
+        "depth": 3,
+        "page": 458
+      },
+      {
+        "title": "率失真的类似鞍点性质（*）",
+        "depth": 2,
+        "page": 461
+      },
+      {
+        "title": "有损联合信源–信道编码",
+        "depth": 2,
+        "page": 464
+      },
+      {
+        "title": "反定理",
+        "depth": 3,
+        "page": 464
+      },
+      {
+        "title": "用分离编码证明可达性",
+        "depth": 3,
+        "page": 465
+      },
+      {
+        "title": "经典有损压缩有哪些局限？",
+        "depth": 2,
+        "page": 468
+      },
+      {
+        "title": "度量熵",
+        "depth": 1,
+        "page": 470
+      },
+      {
+        "title": "覆盖与堆积",
+        "depth": 2,
+        "page": 470
+      },
+      {
+        "title": "有限维空间和体积界",
+        "depth": 2,
+        "page": 472
+      },
+      {
+        "title": "超越体积界",
+        "depth": 2,
+        "page": 476
+      },
+      {
+        "title": "Sudakov 下界",
+        "depth": 3,
+        "page": 478
+      },
+      {
+        "title": "Hilbert 球的度量熵为 1/ε²",
+        "depth": 3,
+        "page": 479
+      },
+      {
+        "title": "Maurey 经验法",
+        "depth": 3,
+        "page": 481
+      },
+      {
+        "title": "度量熵的对偶性",
+        "depth": 3,
+        "page": 482
+      },
+      {
+        "title": "无穷维空间：光滑函数",
+        "depth": 2,
+        "page": 482
+      },
+      {
+        "title": "度量熵与小球概率",
+        "depth": 2,
+        "page": 485
+      },
+      {
+        "title": "度量熵与率失真理论",
+        "depth": 2,
+        "page": 488
+      },
+      {
+        "title": "第五篇习题",
+        "depth": 1,
+        "page": 491
+      },
+      {
+        "title": "第VI篇 统计应用",
+        "depth": 0,
+        "page": 500
+      },
+      {
+        "title": "统计决策论基础",
+        "depth": 1,
+        "page": 502
+      },
+      {
+        "title": "基本设定",
+        "depth": 2,
+        "page": 502
+      },
+      {
+        "title": "Gaussian 位置模型（GLM）",
+        "depth": 2,
+        "page": 504
+      },
+      {
+        "title": "Bayes 风险、极小极大风险与极小极大定理",
+        "depth": 2,
+        "page": 505
+      },
+      {
+        "title": "Bayes 风险",
+        "depth": 3,
+        "page": 505
+      },
+      {
+        "title": "极小极大风险",
+        "depth": 3,
+        "page": 506
+      },
+      {
+        "title": "极小极大风险与 Bayes 风险的对偶视角",
+        "depth": 3,
+        "page": 508
+      },
+      {
+        "title": "极小极大定理",
+        "depth": 3,
+        "page": 509
+      },
+      {
+        "title": "多次观测与样本复杂度",
+        "depth": 2,
+        "page": 510
+      },
+      {
+        "title": "试验的张量积",
+        "depth": 2,
+        "page": 511
+      },
+      {
+        "title": "对数凹性、Anderson 引理与 GLM 的精确极小极大风险",
+        "depth": 2,
+        "page": 512
+      },
+      {
+        "title": "经典大样本渐近理论",
+        "depth": 1,
+        "page": 516
+      },
+      {
+        "title": "从数据处理得到的统计下界",
+        "depth": 2,
+        "page": 516
+      },
+      {
+        "title": "Hammersley–Chapman–Robbins（HCR）下界",
+        "depth": 3,
+        "page": 516
+      },
+      {
+        "title": "Bayes CR 和 HCR 下界",
+        "depth": 3,
+        "page": 517
+      },
+      {
+        "title": "Bayes CR 下界及其推广",
+        "depth": 2,
+        "page": 519
+      },
+      {
+        "title": "极大似然估计量与渐近效率",
+        "depth": 2,
+        "page": 521
+      },
+      {
+        "title": "应用：估计离散分布和熵",
+        "depth": 2,
+        "page": 523
+      },
+      {
+        "title": "互信息法",
+        "depth": 1,
+        "page": 525
+      },
+      {
+        "title": "再论 Gaussian 位置模型与 Shannon 下界",
+        "depth": 2,
+        "page": 526
+      },
+      {
+        "title": "稀疏均值的 Gaussian 位置模型",
+        "depth": 2,
+        "page": 528
+      },
+      {
+        "title": "社团检测",
+        "depth": 2,
+        "page": 530
+      },
+      {
+        "title": "优于随机猜测的估计",
+        "depth": 2,
+        "page": 531
+      },
+      {
+        "title": "归约到假设检验的下界",
+        "depth": 1,
+        "page": 532
+      },
+      {
+        "title": "Le Cam 两点法",
+        "depth": 2,
+        "page": 532
+      },
+      {
+        "title": "Assouad 引理",
+        "depth": 2,
+        "page": 534
+      },
+      {
+        "title": "由互信息方法推导 Assouad 引理",
+        "depth": 2,
+        "page": 535
+      },
+      {
+        "title": "Fano 方法",
+        "depth": 2,
+        "page": 536
+      },
+      {
+        "title": "统计估计的熵界",
+        "depth": 1,
+        "page": 539
+      },
+      {
+        "title": "Yang–Barron 的构造",
+        "depth": 2,
+        "page": 540
+      },
+      {
+        "title": "Bayes 风险的条件互信息表示与容量界",
+        "depth": 3,
+        "page": 541
+      },
+      {
+        "title": "基于 KL 覆盖数的容量上界",
+        "depth": 3,
+        "page": 544
+      },
+      {
+        "title": "用 Hellinger 熵控制容量和 KL 覆盖数",
+        "depth": 3,
+        "page": 545
+      },
+      {
+        "title": "累积风险与单步风险之间的一般界",
+        "depth": 3,
+        "page": 546
+      },
+      {
+        "title": "Le Cam–Birgé 的成对比较",
+        "depth": 2,
+        "page": 547
+      },
+      {
+        "title": "复合假设检验与 Hellinger 距离",
+        "depth": 3,
+        "page": 548
+      },
+      {
+        "title": "Le Cam–Birgé 成对比较估计量的 Hellinger 风险界",
+        "depth": 3,
+        "page": 549
+      },
+      {
+        "title": "用局部熵改进界",
+        "depth": 3,
+        "page": 550
+      },
+      {
+        "title": "使用局部 Hellinger 装填的下界",
+        "depth": 3,
+        "page": 552
+      },
+      {
+        "title": "Yatracos 类与最小距离估计量",
+        "depth": 2,
+        "page": 554
+      },
+      {
+        "title": "Hölder 类上的密度估计",
+        "depth": 2,
+        "page": 556
+      },
+      {
+        "title": "强数据处理不等式",
+        "depth": 1,
+        "page": 560
+      },
+      {
+        "title": "用有噪逻辑门计算布尔函数",
+        "depth": 2,
+        "page": 560
+      },
+      {
+        "title": "强数据处理不等式",
+        "depth": 2,
+        "page": 563
+      },
+      {
+        "title": "有向信息渗流",
+        "depth": 2,
+        "page": 566
+      },
+      {
+        "title": "依赖输入的 SDPI 与 Markov 链的混合",
+        "depth": 2,
+        "page": 570
+      },
+      {
+        "title": "应用：树上的广播与着色",
+        "depth": 2,
+        "page": 573
+      },
+      {
+        "title": "应用：分布式相关性估计",
+        "depth": 2,
+        "page": 575
+      },
+      {
+        "title": "信道比较：退化、较小噪声和较强能力",
+        "depth": 2,
+        "page": 577
+      },
+      {
+        "title": "无向信息渗流",
+        "depth": 2,
+        "page": 579
+      },
+      {
+        "title": "应用：尖峰 Wigner 模型",
+        "depth": 2,
+        "page": 581
+      },
+      {
+        "title": "强数据后处理不等式（post-SDPI）",
+        "depth": 2,
+        "page": 583
+      },
+      {
+        "title": "应用：分布式均值估计",
+        "depth": 2,
+        "page": 586
+      },
+      {
+        "title": "第六篇习题",
+        "depth": 1,
+        "page": 588
+      },
+      {
+        "title": "参考文献",
+        "depth": 1,
+        "page": 600
+      },
+      {
+        "title": "索引",
+        "depth": 1,
+        "page": 634
+      }
+    ],
+    "contentsFile": 0,
+    "contentsNote": "目录链接直达中文译本的对应位置。"
   }
 }

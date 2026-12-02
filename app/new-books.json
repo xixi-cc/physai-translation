@@ -602,5 +602,71 @@
         "size": "14.7 MB"
       }
     ]
+  },
+  {
+    "zh": "几何深度学习的数学基础",
+    "en": "Mathematical Foundations of Geometric Deep Learning",
+    "field": "几何深度学习",
+    "scope": "arXiv:2508.02723v1 · 96 页中文全译",
+    "author": "Haitz Sáez de Ocáriz Borde、Michael Bronstein",
+    "year": "2025",
+    "original": "https://arxiv.org/abs/2508.02723v1",
+    "sourceLabel": "arXiv 原著",
+    "os": "arXiv:2508.02723v1",
+    "category": "AI",
+    "date": "2026-12-02",
+    "cover": "/covers/mathematical-foundations-of-geometric-deep-learning.jpg",
+    "ts": "PDF",
+    "downloads": [
+      {
+        "label": "中文译本",
+        "url": "/pdfs/mathematical-foundations-of-geometric-deep-learning-zh.pdf",
+        "size": "23.8 MB"
+      }
+    ]
+  },
+  {
+    "zh": "信息的物理本质",
+    "en": "Physical Nature of Information: How to Get, Send and Forget Information",
+    "field": "统计物理与信息论",
+    "scope": "2023-06-05 作者稿 · 115 页中文全译",
+    "author": "Gregory Falkovich",
+    "year": "2023",
+    "original": "https://www.weizmann.ac.il/complex/falkovich/sites/complex.falkovich/files/uploads/PNI22.pdf",
+    "sourceLabel": "作者原稿",
+    "os": "2023-06-05 作者稿",
+    "category": "物理",
+    "date": "2026-12-02",
+    "cover": "/covers/physical-nature-of-information.jpg",
+    "ts": "PDF",
+    "downloads": [
+      {
+        "label": "中文译本",
+        "url": "/pdfs/physical-nature-of-information-zh.pdf",
+        "size": "3.0 MB"
+      }
+    ]
+  },
+  {
+    "zh": "信息论：从编码到学习",
+    "en": "Information Theory: From Coding to Learning",
+    "field": "信息论与统计学习",
+    "scope": "2024-08-16 预出版校样 · 651 页中文全译",
+    "author": "Yury Polyanskiy、Yihong Wu",
+    "year": "2024",
+    "original": "https://people.lids.mit.edu/yp/homepage/data/itbook-export.pdf",
+    "sourceLabel": "作者校样",
+    "os": "Cambridge 第 1 版预出版校样",
+    "category": "AI",
+    "date": "2026-12-02",
+    "cover": "/covers/information-theory-from-coding-to-learning.jpg",
+    "ts": "PDF",
+    "downloads": [
+      {
+        "label": "中文译本",
+        "url": "/pdfs/information-theory-from-coding-to-learning-zh.pdf",
+        "size": "5.8 MB"
+      }
+    ]
   }
 ]
